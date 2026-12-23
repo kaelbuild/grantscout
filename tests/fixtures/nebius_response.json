@@ -1,0 +1,20 @@
+{
+  "id": "chatcmpl-grantscout-test",
+  "object": "chat.completion",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"eligible\": true, \"score\": 88, \"disqualifiers\": [], \"warnings\": [\"Rolling intake — confirm the closing date with the operator\"], \"reasons\": [{\"category\": \"topic\", \"text\": \"AI and big data are priority fields (중점분야: AIㆍ빅데이터)\"}, {\"category\": \"goal\", \"text\": \"Direct and follow-on investment support (직접투자, 후속투자)\"}], \"checklist\": [{\"label\": \"Prepare an IR deck for screening\", \"basis\": \"goal_alignment\"}, {\"label\": \"Download and read the announcement PDF\", \"basis\": \"attachment\"}], \"missing_docs\": [\"사업자등록증명 (Certificate of Business Registration)\", \"IR deck\"], \"deadline\": null, \"summary_en\": \"A rolling-intake accelerator program that invests in AI and big-data startups within seven years of founding.\"}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1234,
+    "completion_tokens": 210,
+    "total_tokens": 1444
+  }
+}

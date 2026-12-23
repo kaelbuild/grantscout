@@ -1,0 +1,10 @@
+{
+  "results": [
+    {
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_TEST",
+      "raw_content": "2026년 테스트 창업 지원사업 공고\n신청기간: 2026.12.01 ~ 2026.12.31\n지원대상: 창업 7년 이내 스타트업\n문의: 테스트기관 02-0000-0000",
+      "content": "2026년 테스트 창업 지원사업 공고"
+    }
+  ],
+  "failed_results": []
+}

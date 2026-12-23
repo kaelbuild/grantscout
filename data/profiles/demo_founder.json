@@ -1,0 +1,19 @@
+{
+  "profile_id": "demo-founder-001",
+  "display_name": "Demo Founder (fictional)",
+  "note": "Fictional one-person AI startup profile used for the offline GrantScout demo. Not a real person and not real company data.",
+  "company_name": "Lumen Labs (fictional)",
+  "region": "서울",
+  "city": "서울",
+  "industry": ["AI", "소프트웨어", "모바일 앱", "SaaS"],
+  "entity_type": "법인 (주식회사)",
+  "founded": "2026-03-02",
+  "team_size": 1,
+  "annual_revenue_krw": 0,
+  "age": 34,
+  "gender": "male",
+  "disability": false,
+  "founder_status": "창업기업",
+  "goals": ["R&D 자금", "사업화 자금", "투자 유치", "해외 진출"],
+  "preferred_fields": ["AI", "빅데이터", "SaaS", "모바일", "딥테크"]
+}

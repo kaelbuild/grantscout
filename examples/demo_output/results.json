@@ -1,0 +1,4389 @@
+{
+  "meta": {
+    "tool": "GrantScout",
+    "version": "0.1.0",
+    "generated_at": "2026-12-23T15:07:10+00:00",
+    "run_date": "2026-12-23",
+    "mode": "demo-rule-based",
+    "llm_used": false,
+    "disclaimer": "DEMO MODE: this run made no LLM calls and no web-verification calls. Eligibility and scores were computed by GrantScout's deterministic rule engine (grantscout/matcher.py). The output is not an LLM response and no Tavily citations are shown.",
+    "counts": {
+      "scanned": 30,
+      "eligible": 12,
+      "disqualified": 18,
+      "top_score": 79,
+      "verification_verified": 0,
+      "verification_skipped_no_api_key": 5
+    },
+    "providers": {
+      "apify": {
+        "used": true,
+        "actor": "kaelbuilds/korea-support-programs",
+        "source": "local_dataset",
+        "count": 30
+      },
+      "nebius_token_factory": {
+        "used": false,
+        "api_base": "https://api.tokenfactory.nebius.com/v1",
+        "model": null,
+        "calls": 0,
+        "errors": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "latency_ms": 0,
+        "error_messages": []
+      },
+      "tavily": {
+        "used": false,
+        "endpoints": [
+          "/search",
+          "/extract"
+        ],
+        "requests": 0,
+        "verified": 0,
+        "needs_review": 0,
+        "skipped_no_api_key": 5,
+        "errors": 0,
+        "latency_ms": 0
+      }
+    },
+    "verification_limit": 5
+  },
+  "profile": {
+    "profile_id": "demo-founder-001",
+    "display_name": "Demo Founder (fictional)",
+    "note": "Fictional one-person AI startup profile used for the offline GrantScout demo. Not a real person and not real company data.",
+    "company_name": "Lumen Labs (fictional)",
+    "region": "서울",
+    "city": "서울",
+    "industry": [
+      "AI",
+      "소프트웨어",
+      "모바일 앱",
+      "SaaS"
+    ],
+    "entity_type": "법인 (주식회사)",
+    "founded": "2026-03-02",
+    "team_size": 1,
+    "annual_revenue_krw": 0,
+    "age": 34,
+    "gender": "male",
+    "disability": false,
+    "founder_status": "창업기업",
+    "goals": [
+      "R&D 자금",
+      "사업화 자금",
+      "투자 유치",
+      "해외 진출"
+    ],
+    "preferred_fields": [
+      "AI",
+      "빅데이터",
+      "SaaS",
+      "모바일",
+      "딥테크"
+    ]
+  },
+  "results": [
+    {
+      "rank": 1,
+      "program": {
+        "id": "PBLN_000000000117984",
+        "title": "2026년 제주창조경제혁신센터 창업-BuS 프로그램(W-JOIN) 참여기업 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117984",
+        "ministry": "중소벤처기업부",
+        "agency": "제주창조경제혁신센터",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "예산 소진시까지",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "2026",
+          "제주창조경제혁신센터",
+          "우주",
+          "항공",
+          "액셀러레이팅",
+          "예비창업자",
+          "에너지",
+          "빅데이터",
+          "친환경",
+          "해양",
+          "AI",
+          "중소벤처기업부",
+          "스타트업",
+          "제주",
+          "경남",
+          "경북",
+          "전남",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "광주",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "경영",
+          "창업"
+        ],
+        "summary": "(재)제주창조경제혁신센터 창업-BuS 프로그램은 직접 투자, TIPS 추천 검토, 투자 네트워크 연계를 통해 기업의 성공적인 스케일업을 지원합니다. 기술ㆍ서비스 고도화 및 체계적인 투자 유치 지원을 희망하는 유망 스타트업을 아래와 같이 모집합니다. ☞ 예비창업자 또는 창업 7년 이내 스타트업 - (중점분야) 우주ㆍ항공, 해양, 친환경ㆍ에너지, AIㆍ빅데이터 ※ 중점분야 이외에도 우수한 역량을 가진 스타트업은 지원 가능 ☞ 창업-BuS DB 등록 및 맞춤형 액셀러레이팅 지원 - 제주센터 직접투자 검토, 후속투자 연계 등 기회 제공(인베스터데이 등, TIPS 등) - 기술 컨설팅 및 분야별 멘토링 지원, 제주센터 프로그램(O/I, 글로벌 등) 지원 우대",
+        "howToApply": "온라인 접수 (구글 폼)",
+        "contact": "제주창조경제혁신센터 창업-BuS 담당자 064-710-1965, arijin@ccei.kr",
+        "attachments": [
+          {
+            "name": "[제주센터]_2026_창업BuS_홍보포스터_2 (2).jpg"
+          },
+          {
+            "name": "2026년 제주창조경제혁신센터 공동사업「창업-BuS 프로그램」참여기업 모집 공고문(배포용).pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000117984",
+        "eligible": true,
+        "score": 79,
+        "fit_score": 79,
+        "bucket": "eligible",
+        "breakdown": {
+          "topic_fit": 35,
+          "stage_fit": 20,
+          "goal_fit": 18,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [],
+        "warnings": [],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (빅데이터, AI)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 스타트업, 예비창업, 창업자, 벤처)"
+          },
+          {
+            "category": "stage",
+            "text": "Founding-age window 7 year(s) — profile is 0.81 year(s) since founding"
+          },
+          {
+            "category": "goal",
+            "text": "Investment/IR support (matched: 후속투자, 직접투자, TIPS)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 액셀러레이팅, 컨설팅, 멘토링)"
+          },
+          {
+            "category": "goal",
+            "text": "Global/export angle (matched: 글로벌)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 예산 소진시까지",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (구글 폼)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: [제주센터]_2026_창업BuS_홍보포스터_2 (2).jpg",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 2026년 제주창조경제혁신센터 공동사업「창업-BuS 프로그램」참여기업 모집 공고문(배포용).pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Prepare an IR deck / one-page company profile for screening",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Questions: 제주창조경제혁신센터 창업-BuS 담당자 064-710-1965, arijin@ccei.kr",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)",
+          "IR deck / company introduction (투자유치 programs)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "skipped_no_api_key",
+        "provider": "tavily",
+        "note": "TAVILY_API_KEY not set — official-source verification skipped (no citations fabricated).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": 2,
+      "program": {
+        "id": "PBLN_000000000119170",
+        "title": "2026년 강원창조경제혁신센터 창업-BuS 프로그램 강원브릿지 화요IR 참여기업 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119170",
+        "ministry": "중소벤처기업부",
+        "agency": "강원창조경제혁신센터",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "상시 접수",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "창업-BuS",
+          "강원브릿지",
+          "2026",
+          "기후테크",
+          "미래에너지",
+          "푸드테크",
+          "미래모빌리티",
+          "방위산업",
+          "헬스",
+          "반도체",
+          "강원창조경제혁신센터",
+          "에너지",
+          "로봇",
+          "빅데이터",
+          "창업7년이내",
+          "창업기업",
+          "바이오",
+          "친환경",
+          "AI",
+          "중소벤처기업부",
+          "제주",
+          "경남",
+          "경북",
+          "전남",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "광주",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "창업",
+          "기술"
+        ],
+        "summary": "(재)강원창조경제혁신센터에서는 유망 혁신 창업기업의 연중 상시 발굴과 맞춤형 성장 지원을 위한 창업-BuS(Build up Strategy for Start-ups)프로그램「강원브릿지 화요IR」참여기업을 아래와 같이 모집하오니 창업기업들의 많은 참여바랍니다. ☞ 업력 7년 이내 초격차 분야 창업기업 - 중점분야: 바이오ㆍ헬스 / AIㆍ빅데이터 - 강원 7대 전략산업 우대 : 바이오ㆍ헬스, 반도체, 미래에너지, 미래모빌리티, 방위산업, 기후테크, 푸드테크 ☞ 강원센터 직간접투자 연계검토, 후속 투자 및 TIPS 추천, 강원센터 엑셀러레이팅 지원 - 맞춤형 기술지원 바우처, (중점분야 특화) 전문분야 멘토링, 성장 프로그램(O.I/글로벌등), 지역 혁신기관 연계 지원",
+        "howToApply": "온라인 접수(구글폼)",
+        "contact": "강원창조경제혁신센터 전략투자본부 033-769-1908, 033-248-7932, 7982 / gw119@ccei.kr",
+        "attachments": [
+          {
+            "name": "(참고용)IR발표자료 작성가이드.pdf"
+          },
+          {
+            "name": "[창업-BuS]참가신청서및개인정보동의서.hwp"
+          },
+          {
+            "name": "(포스터)강원창조경제_창업버스.jpg"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000119170",
+        "eligible": true,
+        "score": 79,
+        "fit_score": 79,
+        "bucket": "eligible",
+        "breakdown": {
+          "topic_fit": 35,
+          "stage_fit": 20,
+          "goal_fit": 18,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [],
+        "warnings": [],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (빅데이터, AI)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업, 벤처)"
+          },
+          {
+            "category": "stage",
+            "text": "Founding-age window 7 year(s) — profile is 0.81 year(s) since founding"
+          },
+          {
+            "category": "goal",
+            "text": "Investment/IR support (matched: TIPS, 투자, IR)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 기술지원, 바우처, 멘토링)"
+          },
+          {
+            "category": "goal",
+            "text": "Global/export angle (matched: 글로벌)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 상시 접수",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수(구글폼)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: (참고용)IR발표자료 작성가이드.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: [창업-BuS]참가신청서및개인정보동의서.hwp",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: (포스터)강원창조경제_창업버스.jpg",
+            "basis": "attachment"
+          },
+          {
+            "label": "Prepare an IR deck / one-page company profile for screening",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Questions: 강원창조경제혁신센터 전략투자본부 033-769-1908, 033-248-7932, 7982 / gw119@ccei.kr",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)",
+          "IR deck / company introduction (투자유치 programs)",
+          "Application form from the attachment (신청서 양식)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "skipped_no_api_key",
+        "provider": "tavily",
+        "note": "TAVILY_API_KEY not set — official-source verification skipped (no citations fabricated).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": 3,
+      "program": {
+        "id": "PBLN_000000000119754",
+        "title": "2026년 팁스(TIPS) 창업기업 지원계획 수정 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119754",
+        "ministry": "중소벤처기업부",
+        "agency": "한국엔젤투자협회",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "추후 공지",
+        "status": "unknown",
+        "daysLeft": null,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "글로벌 트랙",
+          "창업 7년 이내",
+          "딥테크트랙",
+          "2026",
+          "일반트랙",
+          "TIPS",
+          "비R&D",
+          "한국엔젤투자협회",
+          "한국벤처캐피탈협회",
+          "팁스",
+          "창업기업",
+          "중소기업기술정보진흥원",
+          "중소벤처기업부",
+          "창업진흥원",
+          "해외마케팅",
+          "R&D",
+          "창업사업화",
+          "제주",
+          "경남",
+          "경북",
+          "전남",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "광주",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "창업"
+        ],
+        "summary": "「2026년 팁스(TIPS) 창업기업 지원계획」을 다음과 같이 수정 공고하오니, 프로그램에 참여를 희망하는 창업기업과 운영사는 참고하시기 바랍니다. ☞ (R&D일반트랙) 창업 7년 이내 기업 (신산업 분야기업은 10년 이내까지 인정) - (R&D딥테크트랙) 팁스(일반트랙)를 수행하여 ’완료‘판정을 받은 기업 - (팁스 비R&D 연계사업 창업사업화ㆍ해외마케팅) 2025년까지 팁스 R&D(일반ㆍ딥테크ㆍ글로벌 트랙) 사업의 협약을 완료한 공고 접수 마감일 기준 창업 7년 이내인 기업 ※ 자세한 지원대상 공고문 참조 ☞ 팁스 R&D 일반트랙 최대 8억원, 팁스R&D 딥테크 트랙 최대 15억원, 팁스 비R&D 연계사업 최대 3억원 지원 ※ 자세한 지원 내용 공고문 참조",
+        "howToApply": "※ 팁스 세부사업별 신청방법 상이, 공고문 참조",
+        "contact": "중소기업 통합콜센터(국번없이 1357) 및 기관별 문의처 공고문 20p 참조",
+        "attachments": [
+          {
+            "name": "2026년_팁스_창업기업_지원계획_수정_공고.pdf"
+          },
+          {
+            "name": "2026년_팁스_창업기업_지원계획_수정_공고+.pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000119754",
+        "eligible": true,
+        "score": 77,
+        "fit_score": 77,
+        "bucket": "eligible",
+        "breakdown": {
+          "topic_fit": 35,
+          "stage_fit": 20,
+          "goal_fit": 18,
+          "urgency": 4
+        },
+        "days_left": null,
+        "disqualifiers": [],
+        "warnings": [
+          "Deadline not published in the source (status unknown) — check the official announcement"
+        ],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (딥테크)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업, 벤처)"
+          },
+          {
+            "category": "stage",
+            "text": "Founding-age window 7 year(s) — profile is 0.81 year(s) since founding"
+          },
+          {
+            "category": "goal",
+            "text": "Investment/IR support (matched: TIPS, 투자, 팁스)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 사업화, R&D)"
+          },
+          {
+            "category": "goal",
+            "text": "Global/export angle (matched: 글로벌, 해외)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 추후 공지",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: ※ 팁스 세부사업별 신청방법 상이, 공고문 참조",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 2026년_팁스_창업기업_지원계획_수정_공고.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 2026년_팁스_창업기업_지원계획_수정_공고+.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Prepare an IR deck / one-page company profile for screening",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Verify the flagged eligibility questions against the official announcement",
+            "basis": "warning"
+          },
+          {
+            "label": "Questions: 중소기업 통합콜센터(국번없이 1357) 및 기관별 문의처 공고문 20p 참조",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)",
+          "IR deck / company introduction (투자유치 programs)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "skipped_no_api_key",
+        "provider": "tavily",
+        "note": "TAVILY_API_KEY not set — official-source verification skipped (no citations fabricated).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": 4,
+      "program": {
+        "id": "PBLN_000000000118858",
+        "title": "2026년 경남 수도권 투자유치 거점센터 데모데이ㆍ멘토링 데이 참기기업 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118858",
+        "ministry": "경상남도",
+        "agency": "경남창조경제혁신센터",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "상시 접수",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "비즈니스모델고도화",
+          "2026",
+          "차세대원전",
+          "우주항공",
+          "투자자",
+          "피칭",
+          "투자상담",
+          "미래모빌리티",
+          "양자기술",
+          "사이버보안",
+          "1:1매칭",
+          "헬스",
+          "경남창조경제혁신센터",
+          "시스템반도체",
+          "네트워크",
+          "예비창업자",
+          "에너지",
+          "로봇",
+          "빅데이터",
+          "창업7년이내",
+          "경상남도",
+          "바이오",
+          "친환경",
+          "해양",
+          "AI",
+          "스타트업",
+          "멘토링",
+          "제주",
+          "경남",
+          "경북",
+          "전남",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "광주",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "경영",
+          "창업"
+        ],
+        "summary": "수도권 투자자와의 1:1 매칭부터 비즈니스모델 고도화까지 경남 스타트업의 성공적인 수도권 진출과 투자유치를 위해 경남 수도권 투자유치 거점센터 데모데이, 멘토링데이 참가기업을 모집합니다. ☞ 수도권 진출 및 투자유치 희망 경상남도 소재 업력 7년 이내 스타트업, 본사/지점/사업장을 경상남도에 이전/설립 예정인 타지역 기업, 요건을 충족하는 지역의 예비창업자(팀) ※ 초격차 분야 : 시스템반도체, 바이오ㆍ헬스, 미래모빌리티, 친환경ㆍ에너지, 로봇, 빅데이터ㆍAI, 사이버보안ㆍ네트워크, 우주항공ㆍ해양, 차세대원전, 양자기술 ☞ 상시 IR 'G-Demoday' 및 기업상담 'G-Mentoring day' 지원 - 상시 IR 'G-Demoday' 지원 : 수도권 주요 AC, VC 초청 IR 피칭 기회 제공, 수도권 투자자와의 1:1 심층 투자 상담 및 피드백, 비즈니스 모델 검증 - 기업상담 'G-Mentoring day' 지원 : 1:1 맞춤형 멘토링, 분야별 전문가 매칭, 기업별 실질적 문제해결 및 스케일업 전략 수립 지원",
+        "howToApply": "온라인 접수 (구글 폼)",
+        "contact": "(G-Space@TIPS) 070-8871-3892, scalable.zephyrus@gmail.com",
+        "attachments": [
+          {
+            "name": "「경남 수도권 투자유치 거점센터 데모데이. 멘토링 데이」 참기기업 모집 공고.png"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000118858",
+        "eligible": true,
+        "score": 76,
+        "fit_score": 76,
+        "bucket": "eligible",
+        "breakdown": {
+          "topic_fit": 35,
+          "stage_fit": 20,
+          "goal_fit": 15,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [],
+        "warnings": [
+          "Title references 경남 although the source marks the program nationwide — confirm residency/registration requirements"
+        ],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (빅데이터, AI)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 스타트업, 예비창업, 창업자)"
+          },
+          {
+            "category": "stage",
+            "text": "Founding-age window 7 year(s) — profile is 0.81 year(s) since founding"
+          },
+          {
+            "category": "goal",
+            "text": "Investment/IR support (matched: 투자유치, 데모데이, IR, 피칭)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 멘토링)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 상시 접수",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (구글 폼)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 「경남 수도권 투자유치 거점센터 데모데이. 멘토링 데이」 참기기업 모집 공고.png",
+            "basis": "attachment"
+          },
+          {
+            "label": "Prepare an IR deck / one-page company profile for screening",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Verify the flagged eligibility questions against the official announcement",
+            "basis": "warning"
+          },
+          {
+            "label": "Questions: (G-Space@TIPS) 070-8871-3892, scalable.zephyrus@gmail.com",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)",
+          "IR deck / company introduction (투자유치 programs)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "skipped_no_api_key",
+        "provider": "tavily",
+        "note": "TAVILY_API_KEY not set — official-source verification skipped (no citations fabricated).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": 5,
+      "program": {
+        "id": "PBLN_000000000119051",
+        "title": "2026년 Startup:D 창업 BuS 참가자 사전 모집 공고(대전창조경제혁신센터)",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119051",
+        "ministry": "중소벤처기업부",
+        "agency": "대전창조경제혁신센터",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "상시 접수",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "2026",
+          "우주항공",
+          "초기투자",
+          "후속투자",
+          "공공기술",
+          "TIPS",
+          "대전창조경제혁신센터",
+          "액셀러레이팅",
+          "예비창업자",
+          "창업자",
+          "로봇",
+          "투자유치",
+          "AI",
+          "대전광역시",
+          "중소벤처기업부",
+          "스타트업",
+          "제주",
+          "경남",
+          "경북",
+          "전남",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "광주",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "창업"
+        ],
+        "summary": "대전창조경제혁신센터 는 연중 상시 공공기술ㆍ우주항공ㆍ로봇ㆍAI 등 유망 스타트업을 상시 발굴하여, 초기 투자부터 TIPS, 후속투자 까지 신속하게 연결하는「2026 년 Startup:D 창업 BuS(Build up Strategy for Startups」프로그램을 운영합니다. ☞ 예비창업자 또는 7 년 이내 창업자 ☞ 기업 IR (Open Window, Open Stage), 액셀러레이팅 (Build-UP, SET-UP), 멘토링, 대전센터 투자검토 ( 직접 · 연계 투자유치 지원 ), 후속투자 (Scale-UP 및 연합 IR 참여 ), 센터 프로그램 연계 등 지원",
+        "howToApply": "온라인 접수(구글 폼)",
+        "contact": "대전창조경제혁신센터 투자전략실 042-385-0796, dci_invest@ccei.kr",
+        "attachments": [
+          {
+            "name": "2026년 StartupD 창업 BuS 참가자 사전 모집 공고.png"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000119051",
+        "eligible": true,
+        "score": 76,
+        "fit_score": 76,
+        "bucket": "eligible",
+        "breakdown": {
+          "topic_fit": 35,
+          "stage_fit": 20,
+          "goal_fit": 15,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [],
+        "warnings": [],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (AI)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 스타트업, 예비창업, 창업자, 벤처)"
+          },
+          {
+            "category": "stage",
+            "text": "Founding-age window 7 year(s) — profile is 0.81 year(s) since founding"
+          },
+          {
+            "category": "goal",
+            "text": "Investment/IR support (matched: 투자유치, 후속투자, TIPS, IR)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 액셀러레이팅, 멘토링)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 상시 접수",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수(구글 폼)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 2026년 StartupD 창업 BuS 참가자 사전 모집 공고.png",
+            "basis": "attachment"
+          },
+          {
+            "label": "Prepare an IR deck / one-page company profile for screening",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Questions: 대전창조경제혁신센터 투자전략실 042-385-0796, dci_invest@ccei.kr",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)",
+          "IR deck / company introduction (투자유치 programs)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "skipped_no_api_key",
+        "provider": "tavily",
+        "note": "TAVILY_API_KEY not set — official-source verification skipped (no citations fabricated).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": 6,
+      "program": {
+        "id": "PBLN_000000000122229",
+        "title": "2026년 창업BuS in 세종 수요투자 라운드 참여기업 상시 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122229",
+        "ministry": "중소벤처기업부",
+        "agency": "세종창조경제혁신센터",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "상시 접수",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "수요투자라운드",
+          "2026",
+          "투자미팅",
+          "창업BuS",
+          "IR피칭",
+          "세종창조경제혁신센터",
+          "사업화",
+          "창업7년이내",
+          "창업기업",
+          "투자유치",
+          "중소벤처기업부",
+          "창업진흥원",
+          "멘토링",
+          "제주",
+          "경남",
+          "경북",
+          "전남",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "광주",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "창업"
+        ],
+        "summary": "세종창조경제혁신센터는 성장 가능성 있는 창업기업을 발굴하고, 투자유치 역량 강화를 지원하기 위해 「2026 창업-BuS in 세종 수요투자라운드」 참여기업을 상시 모집 합니다. ☞ 창업 7년 이내 투자유치 희망기업 ※ AI-빅데이터, GovTech 등 딥테크 우대 ☞ 전문가 진단 및 맞춤형 멘토링, IR 피칭 기회 및 투자 미팅, 후속 성장 사업화 및 투자 검토 지원 ※ 기업 역량에 따라 단계별 맞춤형 지원 가능",
+        "howToApply": "온라인 접수 (세종창업온 홈페이지)",
+        "contact": "세종창조경제혁신센터 044-999-0003",
+        "attachments": [
+          {
+            "name": "[세종창조경제혁신센터] 2026 창업-BuS in 세종 수요투자라운드(미니IR피칭) 신청 안내.pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000122229",
+        "eligible": true,
+        "score": 76,
+        "fit_score": 76,
+        "bucket": "eligible",
+        "breakdown": {
+          "topic_fit": 35,
+          "stage_fit": 20,
+          "goal_fit": 15,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [],
+        "warnings": [
+          "Title references 세종 although the source marks the program nationwide — confirm residency/registration requirements"
+        ],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (빅데이터, 딥테크, AI)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업, 벤처)"
+          },
+          {
+            "category": "stage",
+            "text": "Founding-age window 7 year(s) — profile is 0.81 year(s) since founding"
+          },
+          {
+            "category": "goal",
+            "text": "Investment/IR support (matched: 투자유치, IR, 피칭)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 사업화, 멘토링)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 상시 접수",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (세종창업온 홈페이지)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: [세종창조경제혁신센터] 2026 창업-BuS in 세종 수요투자라운드(미니IR피칭) 신청 안내.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Prepare an IR deck / one-page company profile for screening",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Verify the flagged eligibility questions against the official announcement",
+            "basis": "warning"
+          },
+          {
+            "label": "Questions: 세종창조경제혁신센터 044-999-0003",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)",
+          "IR deck / company introduction (투자유치 programs)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": 7,
+      "program": {
+        "id": "PBLN_000000000124279",
+        "title": "2026년 울산창조경제혁신센터 U-OASIS 프로그램 참가기업 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124279",
+        "ministry": "중소벤처기업부",
+        "agency": "울산창조경제혁신센터",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "상시 접수",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "초격차10대분야",
+          "2026",
+          "크레딧",
+          "딥테크",
+          "TIPS",
+          "오픈이노베이션",
+          "울산창조경제혁신센터",
+          "투자",
+          "중소벤처기업부",
+          "창업진흥원",
+          "IR",
+          "스타트업",
+          "제주",
+          "경남",
+          "경북",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "창업"
+        ],
+        "summary": "울산창조경제혁신센터에서 초격차 10대 분야 등 전분야 딥테크/초기 스타트업을 대상으로 '2026 울산창조경제혁신센터 U-OASIS 프로그램'을 모집합니다. ☞ 업력 7년 이내 딥테크 / 초기 스타트업 ☞ 연중 상시/정기 IR 기회 제공, 맞춤형 바우처(크레딧) 지원, 직ㆍ간접 투자, TIPS(일반형 또는 딥테크) 추천, 후속투자, 오픈이노베이션 추천",
+        "howToApply": "온라인 접수 (구글폼)",
+        "contact": "울산창조경제혁신센터 투자관리팀 052-230-3421, leesh@ccei.kr",
+        "attachments": [
+          {
+            "name": "26년_창업BuS_홍보포스터-_복사본.pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000124279",
+        "eligible": true,
+        "score": 76,
+        "fit_score": 76,
+        "bucket": "eligible",
+        "breakdown": {
+          "topic_fit": 35,
+          "stage_fit": 20,
+          "goal_fit": 15,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [],
+        "warnings": [],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (딥테크)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 스타트업, 벤처)"
+          },
+          {
+            "category": "stage",
+            "text": "Founding-age window 7 year(s) — profile is 0.81 year(s) since founding"
+          },
+          {
+            "category": "goal",
+            "text": "Investment/IR support (matched: 후속투자, TIPS, IR)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 바우처, 크레딧)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 상시 접수",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (구글폼)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 26년_창업BuS_홍보포스터-_복사본.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Prepare an IR deck / one-page company profile for screening",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Questions: 울산창조경제혁신센터 투자관리팀 052-230-3421, leesh@ccei.kr",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)",
+          "IR deck / company introduction (투자유치 programs)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": 8,
+      "program": {
+        "id": "PBLN_000000000120946",
+        "title": "2026년 전남 창업BuS 프로그램 창업기업 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120946",
+        "ministry": "중소벤처기업부",
+        "agency": "전남창조경제혁신센터",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "선착순 접수",
+        "status": "unknown",
+        "daysLeft": null,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "IR피칭기회",
+          "2026",
+          "직접투자",
+          "액셀러레이팅",
+          "전남창조경제혁신센터",
+          "의료",
+          "예비창업자",
+          "에너지",
+          "투자",
+          "창업7년이내",
+          "창업기업",
+          "바이오",
+          "AI",
+          "중소벤처기업부",
+          "창업진흥원",
+          "IR",
+          "스타트업",
+          "멘토링",
+          "제주",
+          "경남",
+          "경북",
+          "전남",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "광주",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "창업"
+        ],
+        "summary": "전남창조경제혁신센터에서 운영 중인 2026년 전남 창업 BuS 참여기업을 아래와 같이 모집합니다. ☞ 에너지ㆍAIㆍ바이오ㆍ의료 등 스타트업(예비창업자(팀) 또는 7년 이내 창업기업) ☞ IR 피칭기회 제공, 액셀러레이팅(멘토링, IR Batch 프로그램 등) 지원 검토, 전남창조경제혁신센터 직접투자(Seed) 검토, 투자 후 TIPS/LIPS 연계 검토 등 지원",
+        "howToApply": "온라인 접수 (구글폼)",
+        "contact": "전남창조경제혁신센터 투자팀 061-661-1947, aaaa@ccei.kr",
+        "attachments": [
+          {
+            "name": "붙임2. 「2026년 전남 창업 BuS」 참여기업 참가 신청서 각 1부.hwp"
+          },
+          {
+            "name": "붙임1. 「2026년 전남 창업 BuS」 참여기업 모집 공고문.hwp"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000120946",
+        "eligible": true,
+        "score": 74,
+        "fit_score": 74,
+        "bucket": "eligible",
+        "breakdown": {
+          "topic_fit": 35,
+          "stage_fit": 20,
+          "goal_fit": 15,
+          "urgency": 4
+        },
+        "days_left": null,
+        "disqualifiers": [],
+        "warnings": [
+          "Deadline not published in the source (status unknown) — check the official announcement",
+          "Title references 전남 although the source marks the program nationwide — confirm residency/registration requirements"
+        ],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (AI)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업, 스타트업, 예비창업, 창업자)"
+          },
+          {
+            "category": "stage",
+            "text": "Founding-age window 7 year(s) — profile is 0.81 year(s) since founding"
+          },
+          {
+            "category": "goal",
+            "text": "Investment/IR support (matched: 직접투자, TIPS, IR, 피칭)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 액셀러레이팅, 멘토링)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 선착순 접수",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (구글폼)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 붙임2. 「2026년 전남 창업 BuS」 참여기업 참가 신청서 각 1부.hwp",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 붙임1. 「2026년 전남 창업 BuS」 참여기업 모집 공고문.hwp",
+            "basis": "attachment"
+          },
+          {
+            "label": "Prepare an IR deck / one-page company profile for screening",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Verify the flagged eligibility questions against the official announcement",
+            "basis": "warning"
+          },
+          {
+            "label": "Questions: 전남창조경제혁신센터 투자팀 061-661-1947, aaaa@ccei.kr",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)",
+          "IR deck / company introduction (투자유치 programs)",
+          "Application form from the attachment (신청서 양식)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": 9,
+      "program": {
+        "id": "PBLN_000000000119999",
+        "title": "2026년 인천창조경제혁신센터 창업-BuS 프로그램 참여기업 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119999",
+        "ministry": "인천광역시",
+        "agency": "인천창조경제혁신센터",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "상시 접수",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "2026",
+          "초격차분야",
+          "창업BuS",
+          "인천창조경제혁신센터",
+          "투자",
+          "창업7년이내",
+          "창업기업",
+          "인천광역시",
+          "컨설팅",
+          "스타트업",
+          "제주",
+          "경남",
+          "경북",
+          "전남",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "광주",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "창업"
+        ],
+        "summary": "연중 상시 우수 스타트업 발굴 및 맞춤형 지원을 위한 '2026년도 인천창조경제혁신센터 창업-BuS(Build up Strategy for Start-ups) 프로그램' 참가 기업을 아래와 같이 모집합니다. 창업 기업들의 많은 참여 바랍니다 ☞ 초격차 분야 업력 7년 이내 창업기업(공고일 기준) ☞ 맞춤형 전문가 컨설팅(바우처 형태), 센터 직접 투자 및 외부 투자 유치, 내부 프로그램(TIPS, 대중견 OI프로그램 등) 연계 및 참여 우대, 전국 센터 연합 IR 참석 및 후속투자 기회 제공 등 지원",
+        "howToApply": "온라인 접수 (인천창업플랫폼) ※ 자세한 신청방법 공고문 참조",
+        "contact": "인천창조경제혁신센터 투자본부 투자2팀 032-458-5073, iccei_bus@ccei.kr",
+        "attachments": [
+          {
+            "name": "[양식] 「인천창조경제혁신센터 창업-BuS」 프로그램 참가 신청서.hwp"
+          },
+          {
+            "name": "[공고문] 2026년 인천창조경제혁신센터 창업-BuS 공고문.pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000119999",
+        "eligible": true,
+        "score": 51,
+        "fit_score": 51,
+        "bucket": "eligible",
+        "breakdown": {
+          "topic_fit": 10,
+          "stage_fit": 20,
+          "goal_fit": 15,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [],
+        "warnings": [],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (플랫폼)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업, 스타트업)"
+          },
+          {
+            "category": "stage",
+            "text": "Founding-age window 7 year(s) — profile is 0.81 year(s) since founding"
+          },
+          {
+            "category": "goal",
+            "text": "Investment/IR support (matched: 후속투자, TIPS, IR)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 바우처, 컨설팅)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 상시 접수",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (인천창업플랫폼) ※ 자세한 신청방법 공고문 참조",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: [양식] 「인천창조경제혁신센터 창업-BuS」 프로그램 참가 신청서.hwp",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: [공고문] 2026년 인천창조경제혁신센터 창업-BuS 공고문.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Prepare an IR deck / one-page company profile for screening",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Questions: 인천창조경제혁신센터 투자본부 투자2팀 032-458-5073, iccei_bus@ccei.kr",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)",
+          "IR deck / company introduction (투자유치 programs)",
+          "Application form from the attachment (신청서 양식)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": 10,
+      "program": {
+        "id": "PBLN_000000000116904",
+        "title": "2026년 중앙부처 및 지자체 창업지원사업 통합 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000116904",
+        "ministry": "중소벤처기업부",
+        "agency": "직접수행",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "추후 공지",
+        "status": "unknown",
+        "daysLeft": null,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "2025",
+          "행사",
+          "보증",
+          "네트워크",
+          "예비창업자",
+          "창업자",
+          "보육",
+          "사업화",
+          "컨설팅",
+          "기술개발",
+          "직접수행",
+          "중소벤처기업부",
+          "융자",
+          "멘토링",
+          "교육",
+          "제주",
+          "경남",
+          "경북",
+          "전남",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "광주",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "경영",
+          "창업",
+          "내수",
+          "수출",
+          "인력",
+          "기술",
+          "금융"
+        ],
+        "summary": "「중소기업창업 지원법」 제14조(창업정책정보의 수집 및 제공)에 따라 2026년 창업지원사업을 공고하오니, 창업기업 및 예비창업자의 적극적인 참여를 바랍니다. ☞ 창업자 및 예비창업자 등 ※ 자세한 지원대상 공고문 참조 ☞ 사업화, 시설ㆍ공간ㆍ보육, 멘토링ㆍ컨설팅ㆍ교육, 행사ㆍ네트워크, 글로벌 진출, 융자, 기술개발(R&D), 인력 등 유형별 창업지원 ※ 자세한 지원내용 공고문 참조",
+        "howToApply": "온라인 접수 (K-Startup 포털 및 각 기관 홈페이지 등) ※ 사업별 별도 공고예정으로, 신청자격 등을 확인하여 개별 신청",
+        "contact": "국번없이 1357 및 각 지원사업 모집 공고문 참조",
+        "attachments": [
+          {
+            "name": "(공고문)_2026년도_중앙부처_및_지자체_창업지원사업_통합공고문(제2025-648호_2025.12.19.).pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000116904",
+        "eligible": true,
+        "score": 39,
+        "fit_score": 39,
+        "bucket": "eligible",
+        "breakdown": {
+          "topic_fit": 10,
+          "stage_fit": 15,
+          "goal_fit": 10,
+          "urgency": 4
+        },
+        "days_left": null,
+        "disqualifiers": [],
+        "warnings": [
+          "Deadline not published in the source (status unknown) — check the official announcement",
+          "Umbrella notice: individual programs are announced separately — pick a specific sub-program"
+        ],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (기술)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업, 예비창업, 창업자, 벤처)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 기술개발, 사업화, R&D, 컨설팅, 멘토링)"
+          },
+          {
+            "category": "goal",
+            "text": "Global/export angle (matched: 글로벌, 수출)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 추후 공지",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (K-Startup 포털 및 각 기관 홈페이지 등) ※ 사업별 별도 공고예정으로, 신청자격 등을 확인하여 개별 신청",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: (공고문)_2026년도_중앙부처_및_지자체_창업지원사업_통합공고문(제2025-648호_2025.12.19.).pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Verify the flagged eligibility questions against the official announcement",
+            "basis": "warning"
+          },
+          {
+            "label": "Questions: 국번없이 1357 및 각 지원사업 모집 공고문 참조",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": 11,
+      "program": {
+        "id": "PBLN_000000000128224",
+        "title": "2026년 울산 남구 청년창업점포 지원사업 참여자 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128224",
+        "ministry": "울산광역시",
+        "agency": "기초자치단체",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "2026-12-01",
+        "applicationEnd": "2026-12-24",
+        "applicationPeriod": "2026-12-01 ~ 2026-12-24",
+        "status": "open",
+        "daysLeft": 1,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "2026",
+          "청년창업점포",
+          "청년창업가",
+          "임차료",
+          "남구",
+          "울산광역시",
+          "예비창업자",
+          "세무회계",
+          "기초자치단체",
+          "전문가",
+          "컨설팅",
+          "마케팅",
+          "제주",
+          "경남",
+          "경북",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "창업"
+        ],
+        "summary": "울산광역시 남구는 예비ㆍ초기 청년 창업가의 실질적 성장을 위한 맞춤형 지원(임차료, 컨설팅, 마케팅 등)을 제공하는 2027년「청년 창업점포 지원사업」참여자를 다음과 같이 모집합니다. ☞ 19 ~ 39세 청년창업가 공고일 기준(1986. 12. 2. ~ 2007. 12. 1.) - 울산 남구에서 창업을 희망하는 예비 창업자 및 초기 창업자 ※ 타 지역 거주자의 경우, 울산 남구에 사업자등록 및 사업 영위가 가능한 자에 한하여 지원 가능 ☞ 임차료, 컨설팅, 마케팅 지원 - (임차료) 월 임차료의 50% 범위 내 최대 80만원(최대 12개월) - (컨설팅) 세무회계ㆍ마케팅 등 분야별 전문가 컨설팅(연 2회) - (마케팅) 마케팅ㆍ판로개척 비용(연 1회, 최대 50만원)",
+        "howToApply": "방문 또는 이메일 접수 - 접수처 : 울산광역시 남구 삼산로 169번길 44 일자리종합센터 3층 창업지원센터(달동, 한전맞은편) - 이메일 : 4song23@korea.kr ※ 이메일 수신여부를 전화(052-226-3273)로 반드시 확인",
+        "contact": "울산광역시 남구 일자리청년과, 일자리종합센터 052-226-3273, 3184",
+        "attachments": [
+          {
+            "name": "[붙임 1] 신청서식(1~4).hwpx"
+          },
+          {
+            "name": "[붙임 2] 제외 업종.hwpx"
+          },
+          {
+            "name": "2027년「청년창업점포 지원사업」참여자 모집 공고.hwpx"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000128224",
+        "eligible": true,
+        "score": 37,
+        "fit_score": 37,
+        "bucket": "eligible",
+        "breakdown": {
+          "topic_fit": 0,
+          "stage_fit": 20,
+          "goal_fit": 7,
+          "urgency": 10
+        },
+        "days_left": 1,
+        "disqualifiers": [],
+        "warnings": [
+          "Title references 울산 although the source marks the program nationwide — confirm residency/registration requirements",
+          "Supports a physical storefront/lease (점포·임차료) — confirm it fits an online/AI product"
+        ],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 예비창업, 창업자)"
+          },
+          {
+            "category": "stage",
+            "text": "Age requirement met (19 ~ 39세; profile age: 34)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 컨설팅)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 2026-12-24 (D-1)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 방문 또는 이메일 접수 - 접수처 : 울산광역시 남구 삼산로 169번길 44 일자리종합센터 3층 창업지원센터(달동, 한전맞은편) - 이메일 : 4song23@korea.kr ※ 이메일 수신여부를 전화(052-226-3273)로 반드시 확인",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: [붙임 1] 신청서식(1~4).hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: [붙임 2] 제외 업종.hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 2027년「청년창업점포 지원사업」참여자 모집 공고.hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Verify the flagged eligibility questions against the official announcement",
+            "basis": "warning"
+          },
+          {
+            "label": "Questions: 울산광역시 남구 일자리청년과, 일자리종합센터 052-226-3273, 3184",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "Application form from the attachment (신청서 양식)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": 12,
+      "program": {
+        "id": "PBLN_000000000121175",
+        "title": "2026년 스타트업 법률지원사업 참여기업 모집 수정 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121175",
+        "ministry": "중소벤처기업부",
+        "agency": "창업진흥원",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "예산 소진시까지",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "2026",
+          "원스톱",
+          "법률상담",
+          "규제",
+          "법률",
+          "애로해소",
+          "예비창업자",
+          "창업기업",
+          "중소벤처기업부",
+          "창업진흥원",
+          "스타트업",
+          "제주",
+          "경남",
+          "경북",
+          "전남",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "광주",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "창업"
+        ],
+        "summary": "창업기업의 법률ㆍ규제 애로해소 지원을 위한 「2026년 스타트업 법률 지원」계획을 다음과 같이 수정 공고합니다. ☞ 기술창업기반 예비창업자 및 창업기업 ☞ 「스타트업 원스톱 지원센터」자문단 소속 변호사를 통한 온라인 법률상담 서비스(지원기업별 최대 300만원(신청건별 최대 100만원)) 지원 - 법률(국내) : 기업 경영 전반에 관한 법률 상담 - 법률(해외) : 해외진출국에 대한 현지 법령 검토 등 ※ 자세한 지원내용 공고문 참조",
+        "howToApply": "온라인 접수 (K-Startup 누리집)",
+        "contact": "창업진흥원 원스톱지원실 044-410-1753, 1745 / onestop@kised.or.kr",
+        "attachments": [
+          {
+            "name": "2026년_스타트업_법률지원사업_참여기업_모집_공고(수정).pdf"
+          },
+          {
+            "name": "2026년_스타트업_법률지원사업_참여기업_모집_공고(수정).hwpx"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000121175",
+        "eligible": true,
+        "score": 36,
+        "fit_score": 36,
+        "bucket": "eligible",
+        "breakdown": {
+          "topic_fit": 10,
+          "stage_fit": 15,
+          "goal_fit": 5,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [],
+        "warnings": [],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (기술)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업, 스타트업, 예비창업, 창업자)"
+          },
+          {
+            "category": "goal",
+            "text": "Global/export angle (matched: 해외)"
+          },
+          {
+            "category": "goal",
+            "text": "Legal/regulatory support (matched: 법률, 규제)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 예산 소진시까지",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (K-Startup 누리집)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 2026년_스타트업_법률지원사업_참여기업_모집_공고(수정).pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 2026년_스타트업_법률지원사업_참여기업_모집_공고(수정).hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "List your legal/regulatory questions for the consultation",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Questions: 창업진흥원 원스톱지원실 044-410-1753, 1745 / onestop@kised.or.kr",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000118350",
+        "title": "2026년 장애인 창업 컨설팅지원 대상자 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118350",
+        "ministry": "중소벤처기업부",
+        "agency": "장애인기업종합지원센터",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "예산 소진시까지",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "2026",
+          "재기창업자",
+          "맞춤형컨설팅",
+          "장애인창업",
+          "장애인기업종합지원센터",
+          "초기창업자",
+          "예비창업자",
+          "장애인",
+          "컨설팅",
+          "중소벤처기업부",
+          "상담",
+          "제주",
+          "경남",
+          "경북",
+          "전남",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "광주",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "창업"
+        ],
+        "summary": "장애인의 창업단계별 차별화된 내용의 1:1 심층 상담을 통하여 성공적 창업을 지원하고자 아래와 같이 2026년 장애인 창업 컨설팅 대상자를 모집하오니, 많은 관심과 참여 바랍니다. ☞ 장애인 예비창업자, 재기창업자, 3년 미만 초기창업자 - 예비창업자 : 모집 공고일 기준 창업을 준비하는 자로서, 사업자 등록하지 않은 자 또는 모집공고일 전일(26년 2월 8일) 까지 폐업한 자 - 재기창업자 : 기존 사업을 폐업하거나 양도하고, 새로운 업종으로 전환하여 재창업하려는 자 - 초기창업자 : 「중소기업창업지원법」제2조제10호에 따른 사업을 개시한 날부터 3년이 지나지 아니한 창업기업 대표자 ☞ 창업단계(예비, 재기, 초기)에 따른 1:1 맞춤형 컨설팅 지원 - 예비 : 경영일반, 사업계획, 정부정책, 자금조달, 아이템 선정, AI 활용 등 - 재기 : 업종전환(피보팅), 폐업정리, 세무회계, 인사노무, 법률, 판로, AI 활용 등 - 초기 : 마케팅, 세무회계, 법률, 판로, 경영 안정, 기술(디지털전환, R&D, AI) 등",
+        "howToApply": "온라인 접수 (창업-NET)",
+        "contact": "장애인기업종합지원센터 창업지원부 02-2181-6526, 6522 / changup@debc.or.kr",
+        "attachments": [
+          {
+            "name": "2026년 장애인 창업 컨설팅 지원 대상자 모집공고.pdf"
+          },
+          {
+            "name": "2026년 장애인 창업 컨설팅 지원 대상자 모집공고.hwp"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000118350",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 80,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 45,
+          "stage_fit": 20,
+          "goal_fit": 9,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [
+          "Targets founders with disabilities only (장애인 창업)"
+        ],
+        "warnings": [],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (AI, 디지털)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업, 초기창업, 예비창업, 창업자)"
+          },
+          {
+            "category": "stage",
+            "text": "Founding-age window 3 year(s) — profile is 0.81 year(s) since founding"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: R&D, 컨설팅)"
+          },
+          {
+            "category": "goal",
+            "text": "Legal/regulatory support (matched: 법률)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 예산 소진시까지",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (창업-NET)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 2026년 장애인 창업 컨설팅 지원 대상자 모집공고.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 2026년 장애인 창업 컨설팅 지원 대상자 모집공고.hwp",
+            "basis": "attachment"
+          },
+          {
+            "label": "List your legal/regulatory questions for the consultation",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Questions: 장애인기업종합지원센터 창업지원부 02-2181-6526, 6522 / changup@debc.or.kr",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000123753",
+        "title": "[경기] 안산시 2026년 특화역량 BI 육성지원사업 ICTㆍSW 창업 컨설팅 지원 참여기업 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123753",
+        "ministry": "경기도",
+        "agency": "경기테크노파크",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "2026-06-29",
+        "applicationEnd": "2026-12-31",
+        "applicationPeriod": "2026-06-29 ~ 2026-12-31",
+        "status": "open",
+        "daysLeft": 8,
+        "regions": [
+          "경기"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "디지털 플랫폼",
+          "창업 컨설팅",
+          "2026",
+          "Social Media",
+          "친환경에너지",
+          "미래모빌리티",
+          "창업보육센터",
+          "헬스",
+          "AR",
+          "클라우드",
+          "모바일",
+          "SW",
+          "경기테크노파크",
+          "안산시",
+          "로봇",
+          "ICT",
+          "블록체인",
+          "빅데이터",
+          "창업기업",
+          "경기도",
+          "바이오",
+          "컨설팅",
+          "AI",
+          "3D프린팅",
+          "경기",
+          "경영",
+          "창업",
+          "기술"
+        ],
+        "summary": "(재)경기테크노파크에서는 안산시 창업자와 창업보육센터 입주기업의 성공적인 창업을 지원하기 위하여 선배 창업자 및 각 분야 전문가와의 컨설팅을 지원하고자 하오니 많은 관심과 참여 바랍니다. ☞ 안산시 관내 ICT/SW 관련 창업기업 - 사업분야 : ICT/SW 융합 산업분야(빅데이터, 클라우드, AI, 바이오ㆍ헬스, 미래모빌리티, 로봇, 친환경에너지, 모바일, 블록체인, AR, 3D프린팅, 디지털 플랫폼, Social Media 등) ☞ ICTㆍSW 창업 컨설팅 지원",
+        "howToApply": "이메일 접수(mj1226@gtp.or.kr)",
+        "contact": "경기테크노파크 안산창업보육센터 031-492-9901",
+        "attachments": [
+          {
+            "name": "(붙임2)신청양식_컨설팅 신청서 동의서.hwp"
+          },
+          {
+            "name": "(붙임1)공고문.pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000123753",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 75,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 45,
+          "stage_fit": 15,
+          "goal_fit": 7,
+          "urgency": 8
+        },
+        "days_left": 8,
+        "disqualifiers": [
+          "Region restricted to 경기 (profile region: 서울)"
+        ],
+        "warnings": [],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (빅데이터, AI, 클라우드, ICT, 모바일)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업, 창업자)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 컨설팅)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 2026-12-31 (D-8)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 이메일 접수(mj1226@gtp.or.kr)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: (붙임2)신청양식_컨설팅 신청서 동의서.hwp",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: (붙임1)공고문.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Questions: 경기테크노파크 안산창업보육센터 031-492-9901",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "Application form from the attachment (신청서 양식)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000119567",
+        "title": "2026년 농식품 크라우드펀딩 지원사업 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119567",
+        "ministry": "농림축산식품부",
+        "agency": "농업정책보험금융원",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "2026-02-03",
+        "applicationEnd": "2026-12-31",
+        "applicationPeriod": "2026-02-03 ~ 2026-12-31",
+        "status": "open",
+        "daysLeft": 8,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "예비창업자ㅊ",
+          "2026",
+          "농업정책보험금융원",
+          "증권형",
+          "후원형",
+          "농식품기업",
+          "펀딩",
+          "수수료",
+          "현장코칭",
+          "농촌",
+          "크라우드펀딩",
+          "농업",
+          "농식품",
+          "식품",
+          "농림축산식품부",
+          "창업7년이내",
+          "창업기업",
+          "컨설팅",
+          "제주",
+          "경남",
+          "경북",
+          "전남",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "광주",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "경영",
+          "창업"
+        ],
+        "summary": "농업, 농촌, 식품 및 관련 분야 아이디어 혹은 기술력 등을 바탕으로 사업을 영위하는 창업 7년 이내 농식품 기업 또는 예비창업자를 대상으로 현장코칭, 컨설팅, 수수료 및 후속 등을 지원해드리는 사업입니다. ☞ 창업 7년 이내 농식품 기업 또는 예비창업자 ※ 자세한 지원대상 공고문 참조 ☞ 현장코칭, 컨설팅, 수수료(증권형, 후원형) 및 후속 지원 ※ 자세한 지원내용 공고문 참조",
+        "howToApply": "온라인 접수 (농식품투자정보플랫폼)",
+        "contact": "농업정책보험금융원 투자금융부 02-3775-6796, wldyd5359@apfs.kr",
+        "attachments": [
+          {
+            "name": "(붙임)_2026년_농식품_크라우드펀딩_운영기준(안).hwp"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000119567",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 53,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 10,
+          "stage_fit": 20,
+          "goal_fit": 15,
+          "urgency": 8
+        },
+        "days_left": 8,
+        "disqualifiers": [
+          "Agriculture/fishery-focused program (농식품) — outside the founder's industry"
+        ],
+        "warnings": [],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (플랫폼)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업, 예비창업, 창업자)"
+          },
+          {
+            "category": "stage",
+            "text": "Founding-age window 7 year(s) — profile is 0.81 year(s) since founding"
+          },
+          {
+            "category": "goal",
+            "text": "Investment/IR support (matched: 투자)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 컨설팅)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 2026-12-31 (D-8)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (농식품투자정보플랫폼)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: (붙임)_2026년_농식품_크라우드펀딩_운영기준(안).hwp",
+            "basis": "attachment"
+          },
+          {
+            "label": "Prepare an IR deck / one-page company profile for screening",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Questions: 농업정책보험금융원 투자금융부 02-3775-6796, wldyd5359@apfs.kr",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)",
+          "IR deck / company introduction (투자유치 programs)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000118943",
+        "title": "[경기] 2026년 기술이전 창업지원사업 필요기술 발굴지원 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118943",
+        "ministry": "경기도",
+        "agency": "경기테크노파크",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "2026-02-13",
+        "applicationEnd": "2026-12-31",
+        "applicationPeriod": "2026-02-13 ~ 2026-12-31",
+        "status": "open",
+        "daysLeft": 8,
+        "regions": [
+          "경기"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "기술 발굴",
+          "연계 지원",
+          "협약관련",
+          "2026",
+          "기술이전창업지원",
+          "발굴",
+          "매칭",
+          "경기테크노파크",
+          "기술이전",
+          "경기도",
+          "컨설팅",
+          "경기",
+          "창업",
+          "기술"
+        ],
+        "summary": "경기도와 경기테크노파크는 우수한 기술을 기반으로 기술이전 창업 및 사업화를 촉진하기 위한 기술이전창업지원 사업을 시행하고자 하오니 많은 관심과 신청바랍니다. ☞ 필요기술 발굴을 희망하는 경기도내 창업 7년 이내 창업기업 및 필요기술 발굴을 희망하는 경기도내 창업예정자 ※ 자세한 지원대상 공고문 참조 ☞ 기술 발굴 및 매칭, 협약관련 컨설팅 등 기술이전 관련 및 사업화 연계 지원",
+        "howToApply": "이메일 접수 (hhkang91@gtp.or.kr)",
+        "contact": "경기테크노파크 기술사업화팀 031-500-3039, hhkang91@gtp.or.kr",
+        "attachments": [
+          {
+            "name": "(붙임) 필요기술 발굴지원 공고문 및 신청서.hwp"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000118943",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 45,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 10,
+          "stage_fit": 20,
+          "goal_fit": 7,
+          "urgency": 8
+        },
+        "days_left": 8,
+        "disqualifiers": [
+          "Region restricted to 경기 (profile region: 서울)"
+        ],
+        "warnings": [],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (기술)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업)"
+          },
+          {
+            "category": "stage",
+            "text": "Founding-age window 7 year(s) — profile is 0.81 year(s) since founding"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 사업화, 컨설팅)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 2026-12-31 (D-8)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 이메일 접수 (hhkang91@gtp.or.kr)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: (붙임) 필요기술 발굴지원 공고문 및 신청서.hwp",
+            "basis": "attachment"
+          },
+          {
+            "label": "Questions: 경기테크노파크 기술사업화팀 031-500-3039, hhkang91@gtp.or.kr",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)",
+          "Application form from the attachment (신청서 양식)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000121247",
+        "title": "[전남] 2026년 3D프린팅 모형설계 및 후가공 수혜기업 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121247",
+        "ministry": "전라남도",
+        "agency": "전남테크노파크",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "예산 소진시 까지",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [
+          "전남광주"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "전남광주",
+          "전남광주통합특별시",
+          "시제품 도면 설계",
+          "IP 권리화",
+          "IP 디딤돌",
+          "2026",
+          "IP창업Zone",
+          "모형제작",
+          "모형설계",
+          "아이디어",
+          "예비창업자",
+          "전라남도",
+          "전남테크노파크",
+          "시제품",
+          "3D프린팅",
+          "전남",
+          "창업",
+          "기술"
+        ],
+        "summary": "(재)전남테크노파크는 전남 도민의 창의적 아이디어를 발굴하고, 이를 IP 권리화 및 사업화로 연계해 지역 경제 활성화에 기여하고자「IP디딤돌 프로그램」을 운영하고 있습니다. 이 프로그램의 일환으로 시제품 제작 지원사업인「2026년 3D프린팅 모형설계 및 후가공」을 운영하오니, 많은 관심과 참여 바랍니다. ☞ IP창업Zone 수료생(‘25년 ~＇26년) (개인 및 기창업자 등) 중 IP 디딤돌 프로그램 권리화 지원사업 수혜자 - 실제 구현 가능성 검토가 필요하며, 출력 가능한 시제품 아이템 ※ 제외대상 : 일반 형태의 피규어 ☞ 3D프린팅 모형설계(시제품 도면 설계) 1인 1건 - 3D프린팅 모형제작 및 후가공(3D프린팅을 통한 출력 및 후가공) 1인 1건",
+        "howToApply": "우편 또는 이메일 접수 - 접수처 : 무안군 삼향읍 오룡3길 2, 4층 전남지식재산센터 - 이메일 : up1234@jntp.or.kr",
+        "contact": "전남테크노파크 전남지식재산센터 070-4285-0220",
+        "attachments": [
+          {
+            "name": "(수혜)2026년 3D프린팅 모형설계 및 후가공 지원사업 수혜기업 모집공고.hwp"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000121247",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 40,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 10,
+          "stage_fit": 15,
+          "goal_fit": 9,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [
+          "Region restricted to 광주, 전남 (profile region: 서울)"
+        ],
+        "warnings": [],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (기술)"
+          },
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 예비창업, 창업자)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 사업화, 시제품)"
+          },
+          {
+            "category": "goal",
+            "text": "Legal/regulatory support (matched: 지식재산)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 예산 소진시 까지",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 우편 또는 이메일 접수 - 접수처 : 무안군 삼향읍 오룡3길 2, 4층 전남지식재산센터 - 이메일 : up1234@jntp.or.kr",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: (수혜)2026년 3D프린팅 모형설계 및 후가공 지원사업 수혜기업 모집공고.hwp",
+            "basis": "attachment"
+          },
+          {
+            "label": "List your legal/regulatory questions for the consultation",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Questions: 전남테크노파크 전남지식재산센터 070-4285-0220",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000123091",
+        "title": "[제주] 2026년 해양수산 창업투자 지원센터사업 수혜기업 모집 재공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123091",
+        "ministry": "제주특별자치도",
+        "agency": "제주테크노파크",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "상시 접수",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [
+          "제주"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "2026",
+          "부산국제수산",
+          "아이디어공모전",
+          "창업투자",
+          "해양수산산업",
+          "바이어초청",
+          "제주테크노파크",
+          "제품생산",
+          "시제품개발",
+          "제주특별자치도",
+          "시제품제작",
+          "전시회",
+          "컨설팅",
+          "마케팅",
+          "중소기업",
+          "제주",
+          "경영",
+          "창업"
+        ],
+        "summary": "2026년도 해양수산부와 제주특별자치도에서 지원하는 ‘제주 해양수산 창업투자 지원센터 사업’의 수혜기업 모집을 위해 다음과 같이 안내하오니 많은 관심과 참여 바랍니다. ☞ 제주특별자치도 내 소재한 해양수산산업 및 전ㆍ후방 연관산업 분야 중소기업(사업자등록 필수) ☞ 해양수산 분야 창업기업지원(신규 창업기업 육성), 마케팅(국내 전시회 참가 및 바이어초청 매칭) 지원 ※ 자세한 지원내용 공고문 참조",
+        "howToApply": "온라인 접수 (제주산업정보서비스)",
+        "contact": "제주테크노파크 용암해수센터 064-720-3004, meh@jejutp.or.kr",
+        "attachments": [
+          {
+            "name": "붙임2. 신규 창업기업 육성_사업안내 및 신청서.hwp"
+          },
+          {
+            "name": "붙임1. 모집재공고문.pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000123091",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 36,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 0,
+          "stage_fit": 15,
+          "goal_fit": 15,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [
+          "Region restricted to 제주 (profile region: 서울)",
+          "Agriculture/fishery-focused program (해양수산) — outside the founder's industry"
+        ],
+        "warnings": [],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업)"
+          },
+          {
+            "category": "goal",
+            "text": "Investment/IR support (matched: 투자)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 시제품, 컨설팅)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 상시 접수",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (제주산업정보서비스)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 붙임2. 신규 창업기업 육성_사업안내 및 신청서.hwp",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 붙임1. 모집재공고문.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Prepare an IR deck / one-page company profile for screening",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Questions: 제주테크노파크 용암해수센터 064-720-3004, meh@jejutp.or.kr",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "IR deck / company introduction (투자유치 programs)",
+          "Application form from the attachment (신청서 양식)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000128336",
+        "title": "2027년 희망리턴패키지 재기사업화(재창업) 홈플러스 피해 소상공인 지원 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336",
+        "ministry": "중소벤처기업부",
+        "agency": "소상공인시장진흥공단",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "2026-12-09",
+        "applicationEnd": "2026-12-23",
+        "applicationPeriod": "2026-12-09 ~ 2026-12-23",
+        "status": "open",
+        "daysLeft": 0,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "재기사업",
+          "전남광주",
+          "재창업진단",
+          "실전교육",
+          "2026",
+          "홈플러스",
+          "사전교육",
+          "희망리턴패키지",
+          "솔루션",
+          "소상공인시장진흥공단",
+          "사업화",
+          "재창업",
+          "중소벤처기업부",
+          "멘토링",
+          "소상공인",
+          "제주",
+          "경남",
+          "경북",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "경영",
+          "창업"
+        ],
+        "summary": "홈플러스 입점 소상공인의 안정적 재기를 지원하기 위한 2027년「희망리턴패키지 재기사업화(재창업)」홈플러스 입점 소상공인 지원 사업을 다음과 같이 공고합니다. ☞ 홈플러스 기업회생절차 개시(‘25.3.4.) 이후 폐업한 홈플러스 입점 소상공인 - 재창업(폐업 후 신규) : 홈플러스 기업회생절차 개시(‘25.3.4.) 후 폐업하고 공고마감일까지 사업자등록이 되지 않은 소상공인 - 창업도약 : 홈플러스 기업회생절차 개시(‘25.3.4.) 후 폐업하고 재창업한 소상공인 ※ 자세한 지원대상 공고문 참조 ☞ 사전교육ㆍ재창업진단, 실전교육ㆍ사업화 지원 - 사전교육 : 지원 적격자 대상 재창업 사업화 방향성 제시와 경영 마인드셋 고취를 위한 기초교육 제공 - 재창업진단 : 소상공인의 재창업 역량을 진단하여, 진단 결과 취약점 개선을 위한 맞춤형 솔루션 제공 - 실전교육 : 취약분야 개선전략이 우수한 소상공인을 선정하여 맞춤형 특화교육 제공 - 사업화 : 밀착멘토링, 사업화자금, 특화 프로그램 지원",
+        "howToApply": "온라인 접수 (소상공인24)",
+        "contact": "(사업관련 문의) 소진공 통합콜센터 1533-0100 / (시스템 관련 오류 문의) 소상공인24 1644-5302",
+        "attachments": [
+          {
+            "name": "「2027년 희망리턴패키지 재기사업화(재창업)」 홈플러스 피해 소상공인 지원 소상공인 모집 공고.hwpx"
+          },
+          {
+            "name": "「2027년 희망리턴패키지 재기사업화(재창업)」 홈플러스 피해 소상공인 지원 소상공인 모집 공고.pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000128336",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 32,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 0,
+          "stage_fit": 15,
+          "goal_fit": 7,
+          "urgency": 10
+        },
+        "days_left": 0,
+        "disqualifiers": [
+          "Targets 소상공인 (small business owners) — profile is a corporation/startup"
+        ],
+        "warnings": [
+          "Closes today (2026-12-23) — only same-day submission is possible"
+        ],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 벤처)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 사업화, 멘토링)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 2026-12-23 (D-0)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (소상공인24)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 「2027년 희망리턴패키지 재기사업화(재창업)」 홈플러스 피해 소상공인 지원 소상공인 모집 공고.hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 「2027년 희망리턴패키지 재기사업화(재창업)」 홈플러스 피해 소상공인 지원 소상공인 모집 공고.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Verify the flagged eligibility questions against the official announcement",
+            "basis": "warning"
+          },
+          {
+            "label": "Questions: (사업관련 문의) 소진공 통합콜센터 1533-0100 / (시스템 관련 오류 문의) 소상공인24 1644-5302",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000128302",
+        "title": "[강원] 태백시 청년 창업자 DB 및 홍보 운영 참여 기업 모집 공고(태백청년센터)",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128302",
+        "ministry": "강원특별자치도",
+        "agency": "강원특별자치도경제진흥원",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "2026-12-07",
+        "applicationEnd": "2027-10-29",
+        "applicationPeriod": "2026-12-07 ~ 2027-10-29",
+        "status": "open",
+        "daysLeft": 310,
+        "regions": [
+          "강원"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "태백청년센터",
+          "2026",
+          "DB구축",
+          "강원특별자치도경제진흥원",
+          "강원특별자치도",
+          "태백시",
+          "청년창업자",
+          "제품",
+          "콘텐츠제작",
+          "SNS",
+          "온라인홍보",
+          "서비스",
+          "홍보",
+          "강원",
+          "창업",
+          "내수"
+        ],
+        "summary": "태백 관내 청년 창업자의 사업화 지원을 위해 아래와 같이 청년 창업자 DB 및 제품 홍보 지원 참여 기업을 모집하오니 관심이 있는 분들의 많은 참여를 바랍니다. ☞ 태백 소재 청년 창업자(만18세 이상 49세 이하) ※ 신청일 기준 주민등록등본상 주소지와 사업자등록증 사업장 소재지 모두 태백시인자 ☞ 태백 청년 창업자 제품ㆍ서비스 정보 등 DB구축과 온라인 홍보 콘텐츠 제작 및 홍보 지원 - DB 구축 : 참여 기본 정보 및 제품ㆍ서비스 정보 수집ㆍ정리 - 온라인 홍보 : 태백청년센터 홈페이지 내 기업ㆍ제품 소개 페이지 등 콘텐츠 제작 및 SNS 활용 홍보",
+        "howToApply": "온라인 접수 (태백청년센터)",
+        "contact": "태백청년센터 033-806-8001",
+        "attachments": [
+          {
+            "name": "[서식1] 태백 청년 창업자 DB 구축 및 제품 홍보 참여 기업 지원 신청서.hwpx"
+          },
+          {
+            "name": "[서식2] 개인정보 수집 및 활용 동의서.hwpx"
+          },
+          {
+            "name": "[서식3] 사업 및 제품서비스 소개 자료 참고 예시.hwpx"
+          },
+          {
+            "name": "태백 청년 창업자 DB 구축 및 제품 홍보 참여 기업 모집.pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000128302",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 31,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 0,
+          "stage_fit": 20,
+          "goal_fit": 7,
+          "urgency": 4
+        },
+        "days_left": 310,
+        "disqualifiers": [
+          "Region restricted to 강원 (profile region: 서울)"
+        ],
+        "warnings": [],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업자)"
+          },
+          {
+            "category": "stage",
+            "text": "Age requirement met (만18세 이상 49세 이하; profile age: 34)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 사업화)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 2027-10-29 (D-310)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (태백청년센터)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: [서식1] 태백 청년 창업자 DB 구축 및 제품 홍보 참여 기업 지원 신청서.hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: [서식2] 개인정보 수집 및 활용 동의서.hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: [서식3] 사업 및 제품서비스 소개 자료 참고 예시.hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 태백 청년 창업자 DB 구축 및 제품 홍보 참여 기업 모집.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Questions: 태백청년센터 033-806-8001",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "Application form from the attachment (신청서 양식)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000125770",
+        "title": "[경남] 함양군 2026년 3차 소규모 창업자 초기 창업자금 지원 사업 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125770",
+        "ministry": "경상남도",
+        "agency": "기초자치단체",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "예산 소진시까지",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [
+          "경남"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "내부수선비",
+          "소규모창업자",
+          "2026",
+          "함양군",
+          "시설투자비",
+          "초기창업자금",
+          "창업교육",
+          "초기창업자",
+          "창업자금",
+          "예비창업자",
+          "기초자치단체",
+          "경상남도",
+          "경남",
+          "창업"
+        ],
+        "summary": "창업 교육이수자의 초기 투자부담 완화로 창업 기회 제공 및 지역경제 활성화와 일자리창출 도모를 위한 「2026년 함양군 소규모 창업자 초기 창업자금 지원 사업」 창업자 모집을 다음과 같이 공고합니다. ☞ 공고일 현재 함양군에 주민등록상 주소를 둔 예비창업자 또는 초기창업자(함양군 개업 사업장) - 예비창업자 : 사업자등록 기준 공고일 이후 새로운 사업장을 개업하여 운영 예정인 자 -초기창업자 : 사업자등록 기준 2026. 1. 1. 이후 공고일 이전 새로운 사업장을 개업하여 운영하는 자 ※ 교육이수조건 : 창업교육 30시간 이상 이수자 및 이수 예정자 ☞ 창업 자금 지원(총사업비의 50%, 최대 1,000만원) - 사업과 직접 관련성이 있는 시설 투자비, 내부수선비, 필수 기자재 설치, 인테리어, 마케팅비 등",
+        "howToApply": "방문 접수 - 접수처 : 함양군청 4층 일자리경제과 일자리창출담당",
+        "contact": "함양군청 일자리경제과 일자리창출담당 055-960-4722",
+        "attachments": [
+          {
+            "name": "2026년 함양군 소규모 창업자 초기 창업자금 지원사업 공고문(3차).hwpx"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000125770",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 29,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 0,
+          "stage_fit": 15,
+          "goal_fit": 8,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [
+          "Region restricted to 경남 (profile region: 서울)"
+        ],
+        "warnings": [],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 초기창업, 예비창업, 창업자)"
+          },
+          {
+            "category": "goal",
+            "text": "Investment/IR support (matched: 투자)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 예산 소진시까지",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 방문 접수 - 접수처 : 함양군청 4층 일자리경제과 일자리창출담당",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 2026년 함양군 소규모 창업자 초기 창업자금 지원사업 공고문(3차).hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Prepare an IR deck / one-page company profile for screening",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Questions: 함양군청 일자리경제과 일자리창출담당 055-960-4722",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "IR deck / company introduction (투자유치 programs)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000128490",
+        "title": "[서울] 노원구 청년가게 2호점 및 16호점 카페 청년창업자 모집 재공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128490",
+        "ministry": "서울특별시",
+        "agency": "기초자치단체",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "2026-12-16",
+        "applicationEnd": "2026-12-30",
+        "applicationPeriod": "2026-12-16 ~ 2026-12-30",
+        "status": "open",
+        "daysLeft": 7,
+        "regions": [
+          "서울"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "그라인더",
+          "시설사용료",
+          "카페장비",
+          "청년가게",
+          "냉동고",
+          "2026",
+          "제빙기",
+          "간판설치",
+          "오븐",
+          "커피머신",
+          "냉장",
+          "노원구",
+          "청년창업자",
+          "쇼케이스",
+          "기초자치단체",
+          "서울특별시",
+          "서울",
+          "경영",
+          "창업"
+        ],
+        "summary": "노원구는 청년들의 창업 도전을 장려하고 청년일자리 창출을 위하여 노원 청년가게 2호점 및 16호점에서 창업할 청년을 다음과 같이 모집하오니 역량있는 청년들의 많은참여 바랍니다. ☞ 공고일 현재 19세 ~ 39세 청년 - 선정자가 계약기간 동안 청년가게에 상근하여 전담운영(주5일 이상, 1일 8시간 이상 상근 근무) - 운영계약 체결 후 6개월 이내에 노원구로 주소지 이전(팀 구성원 전원에 해당) ※ 자세한 신청자격 공고문 참조 ☞ 청년가게 2호점(신규 개점), 16호점 입점 지원 - 커피머신, 그라인더, 쇼케이스, 냉장ㆍ냉동고, 제빙기, 오븐 등 설치된 카페장비 지원 - 시설 사용료 50% 감면 - 기본형 간판 설치 50% 지원",
+        "howToApply": "이메일 접수 (dapone@nowon.go.kr) ※ 이메일 제목은 \"청년가게_성명\"으로 발송 (예 : 청년가게_김노원)",
+        "contact": "노원구 청년정책과 청년일자리팀 02-2116-7112",
+        "attachments": [
+          {
+            "name": "청년가게 위치도 및 현장사진.pdf"
+          },
+          {
+            "name": "제출양식.zip"
+          },
+          {
+            "name": "공고문(재공고).hwpx"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000128490",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 29,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 0,
+          "stage_fit": 20,
+          "goal_fit": 0,
+          "urgency": 9
+        },
+        "days_left": 7,
+        "disqualifiers": [
+          "Offline cafe storefront program (카페) — not a fit for an AI/software product"
+        ],
+        "warnings": [],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업자)"
+          },
+          {
+            "category": "stage",
+            "text": "Age requirement met (19세 ~ 39세; profile age: 34)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 2026-12-30 (D-7)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 이메일 접수 (dapone@nowon.go.kr) ※ 이메일 제목은 \"청년가게_성명\"으로 발송 (예 : 청년가게_김노원)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 청년가게 위치도 및 현장사진.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 제출양식.zip",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 공고문(재공고).hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Questions: 노원구 청년정책과 청년일자리팀 02-2116-7112",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000128340",
+        "title": "[강원] 2027년 석탄산업전환지역 창업활성화 지원사업 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128340",
+        "ministry": "강원특별자치도",
+        "agency": "강원특별자치도경제진흥원",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "2026-12-10",
+        "applicationEnd": "2027-01-08",
+        "applicationPeriod": "2026-12-10 ~ 2027-01-08",
+        "status": "open",
+        "daysLeft": 16,
+        "regions": [
+          "강원"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "맛캐다",
+          "위탁교육비",
+          "공간조성비",
+          "정태영삼맛캐다",
+          "지역재생창업",
+          "주민창업",
+          "석탄산업전환지역",
+          "2026",
+          "일반수용비",
+          "강원특별자치도경제진흥원",
+          "강원특별자치도",
+          "자산취득비",
+          "시설비",
+          "창업활성화",
+          "재료비",
+          "창업기업",
+          "사업화자금",
+          "강원",
+          "창업"
+        ],
+        "summary": "「강원특별자치도 폐광지역개발기금 설치 조례」 제4조에 따라 석탄산업전환지역 창업기업 발굴ㆍ육성을 통한 지역 일자리 창출 및 지역경제 활성화를 위해 추진하는 2027년 석탄산업전환지역 창업활성화 지원사업의 참여기업을 아래와 같이 모집합니다. ☞ 주민창업, 지역재생창업, 정태영삼 맛캐다 분야 별 지원대상 상이 - (주민창업) 석탄산업전환지역 주민 50% 이상 포함된 5명 이상 출자법인 - (지역재생창업) 유휴공간 활용이 가능한 석탄산업전환지역 주민ㆍ단체 - (정태영삼 맛캐다) 강원랜드 사회공헌재단의 외식업(한식, 중식, 일식, 양식(카페, 베이커리 등)) 분야 전문 컨설팅을 원하는 기업 ※ 자세한 지원대상 공고문 참조 ☞ 창업활성화 지원 - (주민창업) 연 50,000천 원 한도 지원 - (지역재생창업) 신규기업(1년차) : 공간조성비 50,000천 원, 사업화자금 50,000천 원 / 계속기업(2~3년차) : 사업화자금 50,000천 한도 내 지원 - (정태영삼 맛캐다) 공간조성비, 일반수용비, 시설비, 자산취득비, 재료비, 위탁교육비 ※ 자세한 지원내용 공고문 참조",
+        "howToApply": "방문 및 우편 접수 ※ 접수처 시군별 상이하므로 공고문 6p 참조",
+        "contact": "강원특별자치도청 폐광지역지원과 033-520-7395 / 강원특별자치도경제진흥원 전략사업부 070-5030-1233, osefang@gwep.or.kr",
+        "attachments": [
+          {
+            "name": "2027 석탄산업전환지역 창업활성화 지원사업 공고문_서식.hwpx"
+          },
+          {
+            "name": "2027년 석탄산업전환지역 창업활성화 지원사업 모집 공고.pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000128340",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 28,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 0,
+          "stage_fit": 15,
+          "goal_fit": 7,
+          "urgency": 6
+        },
+        "days_left": 16,
+        "disqualifiers": [
+          "Region restricted to 강원 (profile region: 서울)"
+        ],
+        "warnings": [],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 사업화, 컨설팅)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 2027-01-08 (D-16)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 방문 및 우편 접수 ※ 접수처 시군별 상이하므로 공고문 6p 참조",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 2027 석탄산업전환지역 창업활성화 지원사업 공고문_서식.hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 2027년 석탄산업전환지역 창업활성화 지원사업 모집 공고.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Questions: 강원특별자치도청 폐광지역지원과 033-520-7395 / 강원특별자치도경제진흥원 전략사업부 070-5030-1233, osefang@gwep.or.kr",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000124471",
+        "title": "[경기] 2026년 생애 최초 경영안정화 교육지원 모집 공고(경기도 중장년 최초 창업 지원)",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124471",
+        "ministry": "경기도",
+        "agency": "경기도시장상권진흥원",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "모집 완료시",
+        "status": "unknown",
+        "daysLeft": null,
+        "regions": [
+          "경기"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "실습중심",
+          "전문지도",
+          "이자비",
+          "2026",
+          "사업화지원",
+          "경기도시장상권진흥원",
+          "창업자금",
+          "예비창업자",
+          "홍보",
+          "경기도",
+          "컨설팅",
+          "마케팅",
+          "교육",
+          "소상공인",
+          "경기",
+          "창업"
+        ],
+        "summary": "경기도와 경기도시장상권진흥원에서는 실습중심 창업 교육ㆍ컨설팅ㆍ창업자금ㆍ이자비 지원 등을 지원하는 [경기도 중장년 최초 창업 지원] 「2026년 생애 최초 경영안정화 교육지원」 사업 모집공고를 아래와 같이 진행하오니 만40세 이상 중장년층 예비창업자의 많은 관심과 참여 바랍니다. ☞ 공고일(’26.5.22.) 기준 경기도 거주, 도내 창업을 희망하는 만 40세 이상인 자 - (예비창업자) 국세청(세무서) 사업자등록(법인ㆍ일반ㆍ간이 등) 등록 이력이 없는 자 ※ 예외: 무매출 사업자, 임대사업자, 공고일 기준 최초 사업개시일 이전 사업자, 비영리단체 대표 ※ 자세한 지원대상 공고문 참조 ☞ 창업 교육(4회), 컨설팅(최대 5회), (창업자금)사업화지원(최대 1천만원 이내), 홍보마케팅, 창업자금 이자비 지원(최대 1백만원) ※ 자세한 지원내용 공고문 참조",
+        "howToApply": "온라인 접수 (경기바로)",
+        "contact": "경기도시장상권진흥원 통합콜센터 1600-8001",
+        "attachments": [
+          {
+            "name": "2026년_생애_최초_경영안정화_교육지원_모집공고_및_신청서식 (52).hwp"
+          },
+          {
+            "name": "2026년_생애_최초_경영안정화_교육지원_모집공고_및_신청서식 (52)+.pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000124471",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 26,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 0,
+          "stage_fit": 15,
+          "goal_fit": 7,
+          "urgency": 4
+        },
+        "days_left": null,
+        "disqualifiers": [
+          "Region restricted to 경기 (profile region: 서울)",
+          "Targets 중장년 (40+) founders (profile age: 34)"
+        ],
+        "warnings": [
+          "Deadline not published in the source (status unknown) — check the official announcement"
+        ],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 예비창업, 창업자)"
+          },
+          {
+            "category": "goal",
+            "text": "Commercialisation/consulting support (matched: 사업화, 컨설팅)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 모집 완료시",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 온라인 접수 (경기바로)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 2026년_생애_최초_경영안정화_교육지원_모집공고_및_신청서식 (52).hwp",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 2026년_생애_최초_경영안정화_교육지원_모집공고_및_신청서식 (52)+.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Verify the flagged eligibility questions against the official announcement",
+            "basis": "warning"
+          },
+          {
+            "label": "Questions: 경기도시장상권진흥원 통합콜센터 1600-8001",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "Application form from the attachment (신청서 양식)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000125634",
+        "title": "[강원] 2026년 지역 여성 창업기업 초기물품 지원사업 참여기업 모집 정정 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125634",
+        "ministry": "강원특별자치도",
+        "agency": "강원특별자치도경제진흥원",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "예산 소진시까지",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [
+          "강원"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "창업초기물품",
+          "초기물품",
+          "2026",
+          "여성창업기업",
+          "강원광역여성새로일하기센터",
+          "강원특별자치도경제진흥원",
+          "강원특별자치도",
+          "새일센터",
+          "여성초기창업자",
+          "창업1년이내",
+          "창업기업",
+          "강원",
+          "경영",
+          "창업"
+        ],
+        "summary": "강원특별자치도경제진흥원(강원광역여성새로일하기센터)은 강원 지역 내 여성 초기 창업자의 안정적인 시장 안착 지원과 자립 기반 마련을 위한「강원 지역 창업 기업 초기물품 지원사업」을 다음과 같이 정정하여 공고하오니 여성 초기 창업자들의 많은 참여 바랍니다. ☞ 지역 내 새일센터를 통해 창업한 여성 창업기업 ☞ 창업 후 1년 이내인 기업 1개사 당 2,000천원 지원(최초 1회 지원), 지원물품 지원",
+        "howToApply": "이메일 접수 (tpdud7230@gwep.or.kr)",
+        "contact": "강원광역새일센터 033-256-9226",
+        "attachments": [
+          {
+            "name": "서식2026년 강원 지역 창업기업 초기물품 지원사업.hwpx"
+          },
+          {
+            "name": "공고2026년 강원 지역 창업기업 초기물품 지원사업.pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000125634",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 26,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 0,
+          "stage_fit": 20,
+          "goal_fit": 0,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [
+          "Region restricted to 강원 (profile region: 서울)",
+          "Targets women founders only (여성 창업)"
+        ],
+        "warnings": [],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [
+          {
+            "category": "stage",
+            "text": "Open to startups (matched: 창업기업, 초기창업, 창업자)"
+          },
+          {
+            "category": "stage",
+            "text": "Founding-age window 1 year(s) — profile is 0.81 year(s) since founding"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 예산 소진시까지",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 이메일 접수 (tpdud7230@gwep.or.kr)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 서식2026년 강원 지역 창업기업 초기물품 지원사업.hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 공고2026년 강원 지역 창업기업 초기물품 지원사업.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Questions: 강원광역새일센터 033-256-9226",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000128406",
+        "title": "[충남] 태안군 2027년 청년어촌정착 지원사업 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128406",
+        "ministry": "충청남도",
+        "agency": "기초자치단체",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "2026-12-15",
+        "applicationEnd": "2027-01-04",
+        "applicationPeriod": "2026-12-15 ~ 2027-01-04",
+        "status": "open",
+        "daysLeft": 12,
+        "regions": [
+          "충남"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "2026",
+          "해양레저관광업",
+          "청년어촌정착",
+          "어촌정착",
+          "양식업",
+          "태안군",
+          "가공업",
+          "어업",
+          "유통업",
+          "수산업",
+          "기초자치단체",
+          "청년",
+          "충청남도",
+          "충남",
+          "창업"
+        ],
+        "summary": "「수산업ㆍ어촌 발전기본법」제15조(가족어가의 경영안정과 수산업 종사자의 육성) 및「귀농어ㆍ귀촌 활성화 및 지원에 관한 법률」제7조(귀농어업인ㆍ귀촌인 정착 지원),「후계농어업인 및 청년농어업인 육성ㆍ지원에 관한 법률」제8조(후계농어업경영인의 선정 및 지원)에 의거 우수 청년인력의 어업창업과 어촌 정착 유도를 위해 영어정착자금을 지원하여 어업분야 신규인력 유입 촉진 및 어촌 고령화 문제 등을 해결하기 위하여 「2027년 청년 어촌정착 지원사업」계획을 다음과 같이 공고합니다. ☞ 만 18세 이상 ~ 만 40세 미만 태안군에 실제 거주하는 수산업경력 3년 이하의 어업, 양식업, 유통업, 가공업 경영인 -연 령 : 사업 시행연도 기준 만 18세 이상 ~ 만 40세 미만 ※‘27년 사업 신청가능 연령 : 1987. 1. 1. ~ 2009. 12. 31. 출생자 - 거주지 : 태안군에 실제 거주(주민등록 포함) - 수산업경영 경력 : 만 40세 미만 수산업경력(어업, 양식업, 유통업, 가공업, 해양레저관광업 등 포함) 3년 이하의 어업, 양식업, 유통업, 가공업 경영인(예정자 포함) ☞ 청년어촌정착지원금 지원",
+        "howToApply": "방문 접수 - 접수처 : 태안군청 수산과 수산기술팀",
+        "contact": "태안군청 수산과 수산기술팀 041-670-2803",
+        "attachments": [
+          {
+            "name": "2027년 청년 어촌정착 지원사업 모집 재공고.hwpx"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000128406",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 25,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 10,
+          "stage_fit": 5,
+          "goal_fit": 2,
+          "urgency": 8
+        },
+        "days_left": 12,
+        "disqualifiers": [
+          "Region restricted to 충남 (profile region: 서울)",
+          "Agriculture/fishery-focused program (어촌) — outside the founder's industry"
+        ],
+        "warnings": [],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "topic",
+            "text": "Topic match (기술)"
+          },
+          {
+            "category": "stage",
+            "text": "Age requirement met (만 18세 이상 ~ 만 40세 미만; profile age: 34)"
+          },
+          {
+            "category": "goal",
+            "text": "Legal/regulatory support (matched: 법률)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 2027-01-04 (D-12)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 방문 접수 - 접수처 : 태안군청 수산과 수산기술팀",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 2027년 청년 어촌정착 지원사업 모집 재공고.hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "List your legal/regulatory questions for the consultation",
+            "basis": "goal_alignment"
+          },
+          {
+            "label": "Questions: 태안군청 수산과 수산기술팀 041-670-2803",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000128405",
+        "title": "[충남] 청양군 청년창업공간 누구나가게 본점ㆍ정산점 A구역 창업도전자 모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128405",
+        "ministry": "충청남도",
+        "agency": "기초자치단체",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "2026-12-14",
+        "applicationEnd": "2026-12-24",
+        "applicationPeriod": "2026-12-14 ~ 2026-12-24",
+        "status": "open",
+        "daysLeft": 1,
+        "regions": [
+          "충남"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "누구나가게",
+          "미창업청년",
+          "2026",
+          "공공요금",
+          "청양군",
+          "창업공간",
+          "홍보",
+          "기초자치단체",
+          "청년",
+          "충청남도",
+          "마케팅",
+          "충남",
+          "창업"
+        ],
+        "summary": "청양군에서는 지역 청년의 창업 활성화를 위해 청년창업공간 누구나가게 운영지원을 하고 있습니다. 이와 관련하여 「누구나가게 본점, 정산점 A구역」을 성실하게 운영할 청년 창업도전자를 다음과 같이 모집하오니 많은 관심과 참여 바랍니다. ☞ 창업을 희망하는 미창업 청년 - 청양군에 주소가 있는 청년(18세~45세) - 청양군에 주소가 없더라도 창업전에는 청양군에 주소를 두어야 함(주소확인 서류제출) - 창업공간 운영에 결격사유가 없는 자 ☞ 창업공간(6개월, 창업활동에 필요한 공간), 공공요금(전기, 수도) 홍보ㆍ마케팅에 관한 사항 등 지원",
+        "howToApply": "방문 접수 - 접수처 : 청양군청 자치행정과(2F) 인구청년팀",
+        "contact": "청양군 자치행정과 인구청년팀 041-940-2962",
+        "attachments": [
+          {
+            "name": "이용규칙(누구나가게).hwpx"
+          },
+          {
+            "name": "청년창업공간 누구나가게(본점 및 정산A호점) 창업도전자 모집공고.hwpx"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000128405",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 15,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 0,
+          "stage_fit": 5,
+          "goal_fit": 0,
+          "urgency": 10
+        },
+        "days_left": 1,
+        "disqualifiers": [
+          "Region restricted to 충남 (profile region: 서울)"
+        ],
+        "warnings": [],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "stage",
+            "text": "Age requirement met (18세~45세; profile age: 34)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 2026-12-24 (D-1)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 방문 접수 - 접수처 : 청양군청 자치행정과(2F) 인구청년팀",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 이용규칙(누구나가게).hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 청년창업공간 누구나가게(본점 및 정산A호점) 창업도전자 모집공고.hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Questions: 청양군 자치행정과 인구청년팀 041-940-2962",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000127669",
+        "title": "2027년 충북 청년농업인 스마트팜 창업 지원사업 공모",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127669",
+        "ministry": "충청북도",
+        "agency": "직접수행",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "2026-11-09",
+        "applicationEnd": "2026-12-31",
+        "applicationPeriod": "2026-11-09 ~ 2026-12-31",
+        "status": "open",
+        "daysLeft": 8,
+        "regions": [],
+        "nationwide": true,
+        "hashtags": [
+          "전남광주",
+          "2026",
+          "괴산",
+          "영동",
+          "보은",
+          "옥천",
+          "단양",
+          "제천",
+          "시설채소",
+          "신축",
+          "청년농업인",
+          "과수",
+          "화훼",
+          "스마트팜",
+          "충청북도",
+          "직접수행",
+          "제주",
+          "경남",
+          "경북",
+          "전북",
+          "충남",
+          "충북",
+          "강원",
+          "경기",
+          "세종",
+          "울산",
+          "대전",
+          "인천",
+          "대구",
+          "부산",
+          "서울",
+          "창업"
+        ],
+        "summary": "청년농업인의 지속가능한 창업기반 마련 및 지역 특성에 맞는 맞춤형 스마트팜 창업지원을 통한 유능한 인재 유입 등 농업경쟁력 강화하고자「2027년 청년농업인 스마트팜 창업 지원사업 공모」를 실시 합니다. 많은 관심과 신청 바랍니다. ☞ 도내 청년농업인 및 정착을 희망하는 청년농업인 - 청년농업인은 사업신청년도 기준 19세 이상 ~ 49세 이하로 함 - 관외 거주자의 경우 사업대상자로 선정된 후 교부결정전까지 사업예정지 시ㆍ군으로 주소지 이전 완료 ※ 대상시군 : 6개 시군(제천, 보은, 옥천, 영동, 괴산, 단양) ☞ 청년농업인 대상 스마트팜(시설채소, 화훼, 과수) 신축 지원 - 개소당 500백만원/0.3ha, 450백만원/0.3ha 지원",
+        "howToApply": "방문 접수 - 접수처 : 관할 시ㆍ군",
+        "contact": "충청북도 대표번호 043-220-2114",
+        "attachments": [
+          {
+            "name": "2027년 청년농업인 스마트팜 창업 지원사업 시행지침.hwpx"
+          },
+          {
+            "name": "2027년 청년농업인 스마트팜 창업 지원사업 공모계획.hwpx"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000127669",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 13,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 0,
+          "stage_fit": 5,
+          "goal_fit": 0,
+          "urgency": 8
+        },
+        "days_left": 8,
+        "disqualifiers": [
+          "Agriculture/fishery-focused program (농업인, 스마트팜) — outside the founder's industry"
+        ],
+        "warnings": [
+          "Title references 충북 although the source marks the program nationwide — confirm residency/registration requirements"
+        ],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "stage",
+            "text": "Age requirement met (19세 이상 ~ 49세 이하; profile age: 34)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 2026-12-31 (D-8)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 방문 접수 - 접수처 : 관할 시ㆍ군",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: 2027년 청년농업인 스마트팜 창업 지원사업 시행지침.hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 2027년 청년농업인 스마트팜 창업 지원사업 공모계획.hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Verify the flagged eligibility questions against the official announcement",
+            "basis": "warning"
+          },
+          {
+            "label": "Questions: 충청북도 대표번호 043-220-2114",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000128437",
+        "title": "[경북] 경주시 2026년 2차 청년 新골든 창업특구 조성사업 6차년도 청년참여자(팀) 추가모집 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128437",
+        "ministry": "경상북도",
+        "agency": "기초자치단체",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "2026-12-11",
+        "applicationEnd": "2026-12-31",
+        "applicationPeriod": "2026-12-11 ~ 2026-12-31",
+        "status": "open",
+        "daysLeft": 8,
+        "regions": [
+          "경북"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "시설인테리어",
+          "원재료구매",
+          "2026",
+          "창업특구",
+          "기계구입",
+          "원도심",
+          "홍보비",
+          "창업공간",
+          "장비구입",
+          "경주시",
+          "청년창업",
+          "기초자치단체",
+          "경상북도",
+          "경북",
+          "창업"
+        ],
+        "summary": "지역 내 원도심 활성화와 청년 일자리창출을 위해 한국수력원자력(주)와 함께하는「경주시 新골든 창업특구 조성사업 6차년도」를 다음과 같이 공고하오니 경쟁력 있는 아이디어와 열정으로 지역발전을 위한 프로젝트를 함께 수행하는 예비 청년 참여자(팀)들의 많은 참여 바랍니다. ☞ 주민등록상 주소지가 경주시인 (예비)창업 청년 참여자 개인 및 팀(단체) - (개인) 19세 이상 ~ 39세 이하 청년(2007년생 ~ 1987년생) - 팀(단체) 대표자가 청년이면서 팀원 50% 이상이 청년으로 구성된 팀 ☞ 원도심 내 청년창업 지원(팀당 최대 3,000만원 이내) - 홍보비 및 원재료 구매, 창업공간 시설 인테리어, 창업에 직접 필요한 기계ㆍ장비 구입 등 지원 ※ 자세한 지원내용 공고문 참조",
+        "howToApply": "이메일 접수 (godo1539@naver.com) ※ 메일 및 첨부파일 제목 [2026_新골든 창업특구 조성사업 6차년도 2차 사업지원_성명]",
+        "contact": "경주시청년센터 070-8806-9213, 4131-5656, godo1539@naver.com",
+        "attachments": [
+          {
+            "name": "[붙임] 2026년 경주시 청년 『新골든 창업특구 조성사업 6차년도』 참여자(팀) 신청서 등.hwpx"
+          },
+          {
+            "name": "2차모집 포스터.pdf"
+          },
+          {
+            "name": "신골든 6차년도_2차모집 공고문.pdf"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000128437",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 13,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 0,
+          "stage_fit": 5,
+          "goal_fit": 0,
+          "urgency": 8
+        },
+        "days_left": 8,
+        "disqualifiers": [
+          "Region restricted to 경북 (profile region: 서울)"
+        ],
+        "warnings": [],
+        "notes": [],
+        "reasons": [
+          {
+            "category": "stage",
+            "text": "Age requirement met (19세 이상 ~ 39세 이하; profile age: 34)"
+          }
+        ],
+        "checklist": [
+          {
+            "label": "Submit before 2026-12-31 (D-8)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 이메일 접수 (godo1539@naver.com) ※ 메일 및 첨부파일 제목 [2026_新골든 창업특구 조성사업 6차년도 2차 사업지원_성명]",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: [붙임] 2026년 경주시 청년 『新골든 창업특구 조성사업 6차년도』 참여자(팀) 신청서 등.hwpx",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 2차모집 포스터.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Download and read: 신골든 6차년도_2차모집 공고문.pdf",
+            "basis": "attachment"
+          },
+          {
+            "label": "Questions: 경주시청년센터 070-8806-9213, 4131-5656, godo1539@naver.com",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)",
+          "Application form from the attachment (신청서 양식)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    },
+    {
+      "rank": null,
+      "program": {
+        "id": "PBLN_000000000117277",
+        "title": "[경남] 하동군 2026년 소상공인 생애 첫 창업 지원사업 공고",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117277",
+        "ministry": "경상남도",
+        "agency": "기초자치단체",
+        "category": "창업",
+        "categoryEn": "Startup",
+        "applicationStart": "",
+        "applicationEnd": "",
+        "applicationPeriod": "예산 소진시까지",
+        "status": "rolling",
+        "daysLeft": null,
+        "regions": [
+          "경남"
+        ],
+        "nationwide": false,
+        "hashtags": [
+          "2026",
+          "배달료",
+          "하동군",
+          "경영환경개선",
+          "점포",
+          "임대료",
+          "창업지원",
+          "기초자치단체",
+          "경상남도",
+          "소상공인",
+          "경남",
+          "창업"
+        ],
+        "summary": "첫 창업을 한 소상공인의 경영비용 부담을 완화하고 지속적인 성장을 지원하고자 「2026년도 하동군 생애 첫 창업 지원사업」 사업을 다음과 같이 공고합니다. ☞ 2026. 1. 1. 이후로 하동군에서 처음 사업자등록을 한 소상공인 중 신청일 현재 정상영업 중인 점포 ※ 타 지역에서 창업을 했던 사람도 2026. 1. 1. 이전에 하동군에서 사업자등록을 한 이력이 없으면 신청 가능 ☞ 임대료 최대 100만원, 경영환경 개선 최대 600만원, 배달료 업체당 최대 100만원 지원 ※ 자세한 지원내용 공고문 참조",
+        "howToApply": "방문 또는 우편 접수 - 방문 : 하동군청 경제통상과 경제정책부서(본관 2층) - 우편 : 하동군청 경제통상과 경제정책부서(하동읍 군청로 23, 하동군청 경제통상과)",
+        "contact": "하동군청 경제통상과 경제정책부서 055-880-2805",
+        "attachments": [
+          {
+            "name": "★2026년 하동군 생애 ù 창업 지원사업 공고문.hwp"
+          }
+        ]
+      },
+      "match": {
+        "program_id": "PBLN_000000000117277",
+        "eligible": false,
+        "score": 0,
+        "fit_score": 6,
+        "bucket": "disqualified",
+        "breakdown": {
+          "topic_fit": 0,
+          "stage_fit": 0,
+          "goal_fit": 0,
+          "urgency": 6
+        },
+        "days_left": null,
+        "disqualifiers": [
+          "Region restricted to 경남 (profile region: 서울)",
+          "Targets 소상공인 (small business owners) — profile is a corporation/startup"
+        ],
+        "warnings": [
+          "Supports a physical storefront/lease (점포·임차료) — confirm it fits an online/AI product"
+        ],
+        "notes": [
+          "Rolling intake (상시 / 예산 소진 시까지): no fixed closing date"
+        ],
+        "reasons": [],
+        "checklist": [
+          {
+            "label": "Submit before 예산 소진시까지",
+            "basis": "announcement"
+          },
+          {
+            "label": "Apply via: 방문 또는 우편 접수 - 방문 : 하동군청 경제통상과 경제정책부서(본관 2층) - 우편 : 하동군청 경제통상과 경제정책부서(하동읍 군청로 23, 하동군청 경제통상과)",
+            "basis": "announcement"
+          },
+          {
+            "label": "Download and read: ★2026년 하동군 생애 ù 창업 지원사업 공고문.hwp",
+            "basis": "attachment"
+          },
+          {
+            "label": "Verify the flagged eligibility questions against the official announcement",
+            "basis": "warning"
+          },
+          {
+            "label": "Questions: 하동군청 경제통상과 경제정책부서 055-880-2805",
+            "basis": "announcement"
+          }
+        ],
+        "missing_docs": [
+          "사업자등록증명 (Certificate of Business Registration)",
+          "법인등기부등본 (Corporate Registry Extract)",
+          "대표자 신분증 (Founder ID)",
+          "최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)"
+        ],
+        "method": "rule-based-demo (deterministic; no LLM call)"
+      },
+      "verification": {
+        "status": "not_run",
+        "provider": "tavily",
+        "note": "Verification is limited to the top eligible programs (--verify-top).",
+        "query": null,
+        "official_source_url": null,
+        "citations": [],
+        "deadline_check": {
+          "dataset_end": null,
+          "found_dates": [],
+          "match": null,
+          "note": "Not checked"
+        },
+        "extracted_chars": 0,
+        "latency_ms": 0
+      }
+    }
+  ]
+}

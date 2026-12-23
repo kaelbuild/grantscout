@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GrantScout report — 2026-12-23 (demo-rule-based)</title>
+<style>
+:root{--bg:#f3f5fa;--card:#ffffff;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--brand:#1d4ed8;--brand2:#0f172a;--ok:#059669;--warn:#b45309;--bad:#b91c1c;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR","Apple SD Gothic Neo",sans-serif;line-height:1.55;font-size:15px}
+a{color:var(--brand);text-decoration:none} a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px 60px}
+.hero{background:linear-gradient(135deg,#0b1220 0%,#1e3a8a 60%,#2563eb 100%);color:#fff;padding:34px 0 30px;margin-bottom:22px}
+.hero .wrap{padding-bottom:0}
+.brandline{display:flex;align-items:center;gap:12px}
+.logo{width:40px;height:40px;border-radius:10px;background:#fff;color:#1d4ed8;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:16px;letter-spacing:.5px}
+h1{margin:0;font-size:30px;letter-spacing:-.02em}
+.tag{margin:4px 0 0;color:#cbd5f5;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:999px;padding:3px 11px;font-size:12.5px}
+.chip.demo{background:#f59e0b;border-color:#f59e0b;color:#1c1300;font-weight:700}
+.chip.live{background:#10b981;border-color:#10b981;color:#022c1b;font-weight:700}
+.banner{border-radius:12px;padding:13px 16px;margin:0 0 18px;font-size:13.5px;border:1px solid}
+.banner.demo{background:#fff8e6;border-color:#f5c26b;color:#5b3a00}
+.banner.live{background:#e8f8f1;border-color:#7bd3ae;color:#064e33}
+.banner b{font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:18px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.stat .k{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+.stat .v{font-size:25px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.stat .s{font-size:12px;color:var(--muted)}
+.providers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}
+@media(max-width:900px){.providers{grid-template-columns:1fr}}
+.prov{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:12.5px}
+.prov .n{font-weight:700;font-size:13px;display:flex;align-items:center;gap:7px}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block;background:#94a3b8}
+.dot.on{background:#10b981}.dot.off{background:#f59e0b}
+.prov .d{color:var(--muted);margin-top:4px}
+.section{margin-top:26px}
+.section h2{font-size:20px;margin:0 0 4px;letter-spacing:-.01em}
+.section .sub{color:var(--muted);font-size:13px;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.card.ranked{border-left:4px solid #cbd5e1}
+.card.ranked.top{border-left-color:#10b981}
+.cardhead{display:flex;gap:14px;align-items:flex-start}
+.rank{flex:0 0 auto;width:36px;height:36px;border-radius:10px;background:#eef2ff;color:#1e3a8a;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px}
+.titleblock{flex:1 1 auto;min-width:0}
+.ptitle{font-size:17.5px;font-weight:750;margin:0 0 3px;letter-spacing:-.01em;word-break:keep-all}
+.pmeta{color:var(--muted);font-size:12.8px}
+.scorebox{flex:0 0 auto;text-align:right;min-width:112px}
+.score{font-size:32px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.score small{font-size:12px;color:var(--muted);font-weight:600}
+.score.good{color:var(--ok)} .score.mid{color:var(--brand)} .score.low{color:#64748b}
+.bd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 4px}
+.bd .item{background:#f8fafc;border:1px solid var(--line);border-radius:9px;padding:7px 9px;font-size:11.5px;color:var(--muted)}
+.bd .item b{display:block;color:var(--ink);font-size:14px;font-weight:700}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 0}
+.badge{font-size:11.5px;border-radius:999px;padding:2px 9px;border:1px solid var(--line);background:#f8fafc;color:#334155;font-weight:650}
+.badge.dday{background:#eff6ff;border-color:#bfdbfe;color:#1e40af}
+.badge.ok{background:#ecfdf5;border-color:#a7f3d0;color:#065f46}
+.badge.warn{background:#fffbeb;border-color:#fcd34d;color:#78350f}
+.badge.bad{background:#fef2f2;border-color:#fecaca;color:#991b1b}
+.badge.muted{color:#64748b}
+.summary{margin:12px 0 0;font-size:13.5px;color:#334155;background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:10px 12px;white-space:pre-wrap;word-break:keep-all}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+@media(max-width:900px){.cols{grid-template-columns:1fr}}
+h4{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+ul.clean{margin:0;padding-left:18px;font-size:13.3px}
+ul.clean li{margin:3px 0}
+ol.check{margin:0;padding-left:20px;font-size:13.2px}
+ol.check li{margin:3px 0}
+.basis{font-size:10.5px;color:#64748b;border:1px solid var(--line);border-radius:5px;padding:0 4px;margin-left:4px;white-space:nowrap}
+.warnlist{margin:0;padding-left:18px;font-size:13.2px;color:#78350f}
+.notelist{margin:6px 0 0;padding-left:18px;font-size:13px;color:#475569}
+.docs{margin-top:12px;font-size:12.8px}
+.docs span.doc{display:inline-block;background:#f1f5f9;border:1px solid var(--line);border-radius:7px;padding:2px 8px;margin:2px 4px 2px 0}
+.verify{margin-top:13px;border-top:1px dashed var(--line);padding-top:11px;font-size:12.8px}
+.verify .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.verify a{word-break:break-all}
+.cite{margin:4px 0 0;padding-left:18px;font-size:12.5px}
+.actions{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;border-radius:9px;padding:6px 13px;font-size:12.8px;font-weight:650;border:1px solid #cbd5e1;background:#fff;color:#0f172a}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+table.dq{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:12.8px}
+table.dq th{background:#f8fafc;text-align:left;padding:9px 11px;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);border-bottom:1px solid var(--line)}
+table.dq td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+table.dq tr:last-child td{border-bottom:0}
+table.dq td.t{font-weight:650;min-width:280px}
+table.dq td.reason{color:#7f1d1d}
+.profile{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media(max-width:900px){.profile{grid-template-columns:repeat(2,1fr)}}
+.pf{background:#f8fafc;border:1px solid var(--line);border-radius:9px;padding:8px 10px;font-size:12px;color:var(--muted)}
+.pf b{display:block;color:var(--ink);font-size:13.5px;font-weight:650}
+footer{margin-top:30px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:14px}
+details summary{cursor:pointer;color:var(--brand);font-size:12.8px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brandline">
+      <div class="logo">GS</div>
+      <div>
+        <h1>GrantScout</h1>
+        <p class="tag">Korean government support programs, matched to your startup — with receipts.</p>
+      </div>
+    </div>
+    <div class="chips">
+      <span class="chip demo">DEMO · rule engine · no LLM</span>
+      <span class="chip">Run date: 2026-12-23</span>
+      <span class="chip">Programs scanned: 30</span>
+      <span class="chip">Generated: 2026-12-23T15:07:10+00:00</span>
+      <span class="chip">v0.1.0</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="banner demo"><b>Offline demo mode.</b> No LLM calls and no web verification were made. Every score, reason and disqualifier below was computed by GrantScout's deterministic rule engine (grantscout/matcher.py). Tavily verification is skipped because <code>TAVILY_API_KEY</code> is not set. Set <code>NEBIUS_API_KEY</code> and <code>TAVILY_API_KEY</code> to run the live pipeline.</div>
+
+  <div class="grid">
+    <div class="stat"><div class="k">Scanned</div><div class="v">30</div><div class="s">open startup programs</div></div>
+    <div class="stat"><div class="k">Eligible</div><div class="v" style="color:var(--ok)">12</div><div class="s">passed every hard rule</div></div>
+    <div class="stat"><div class="k">Disqualified</div><div class="v" style="color:var(--bad)">18</div><div class="s">with explicit reasons</div></div>
+    <div class="stat"><div class="k">Top score</div><div class="v" style="color:var(--brand)">79</div><div class="s">best fit / 100</div></div>
+    <div class="stat"><div class="k">Sources verified</div><div class="v">0</div><div class="s">0 — skipped (no TAVILY_API_KEY)</div></div>
+  </div>
+
+  <div class="providers">
+    <div class="prov"><div class="n"><span class="dot on"></span>Apify · korea-support-programs</div>
+      <div class="d">local_dataset · 30 records · actor kaelbuilds/korea-support-programs</div></div>
+    <div class="prov"><div class="n"><span class="dot off"></span>Nebius Token Factory</div>
+      <div class="d">not used in this run (demo rule engine)</div></div>
+    <div class="prov"><div class="n"><span class="dot off"></span>Tavily Search / Extract</div>
+      <div class="d">0 request(s) · verified 0 · skipped 5</div></div>
+  </div>
+
+  
+<div class="card">
+  <div class="cardhead" style="margin-bottom:10px">
+    <div class="titleblock">
+      <div class="ptitle" style="font-size:16px">Founder profile</div>
+      <div class="pmeta">Supplied as JSON to the matcher; the offline demo profile is fictional.</div>
+    </div>
+  </div>
+  <div class="profile">
+    <div class="pf">Name<b>Demo Founder (fictional)</b></div>
+    <div class="pf">Company<b>Lumen Labs (fictional)</b></div>
+    <div class="pf">Region<b>서울</b></div>
+    <div class="pf">Founded<b>2026-03-02</b></div>
+    <div class="pf">Industry<b>AI, 소프트웨어, 모바일 앱, SaaS</b></div>
+    <div class="pf">Entity<b>법인 (주식회사)</b></div>
+    <div class="pf">Founder age<b>34</b></div>
+    <div class="pf">Goals<b>R&amp;D 자금, 사업화 자금, 투자 유치, 해외 진출</b></div>
+  </div>
+</div>
+
+  <div class="section">
+    <h2>Ranked shortlist — eligible programs</h2>
+    <div class="sub">12 of 30 programs passed the hard eligibility rules, ordered by fit score. Read the official announcement before applying.</div>
+    
+<div class="card ranked top">
+  <div class="cardhead">
+    <div class="rank">#1</div>
+    <div class="titleblock">
+      <div class="ptitle">2026년 제주창조경제혁신센터 창업-BuS 프로그램(W-JOIN) 참여기업 모집 공고</div>
+      <div class="pmeta">중소벤처기업부 · 제주창조경제혁신센터 · 창업</div>
+      <div class="badges">
+        <span class="badge muted">Rolling intake</span>
+        <span class="badge">Period: 예산 소진시까지</span>
+        <span class="badge">Nationwide</span>
+        <span class="badge muted">Rule engine (demo)</span>
+      </div>
+    </div>
+    <div class="scorebox">
+      <div class="score good">79<small>/100</small></div>
+      <div class="pmeta">fit score</div>
+    </div>
+  </div>
+  <div class="bd"><div class="item">Topic fit<b>35 / 45</b></div><div class="item">Stage fit<b>20 / 25</b></div><div class="item">Goal fit<b>18 / 20</b></div><div class="item">Urgency<b>6 / 10</b></div></div>
+  <div class="summary">(재)제주창조경제혁신센터 창업-BuS 프로그램은 직접 투자, TIPS 추천 검토, 투자 네트워크 연계를 통해 기업의 성공적인 스케일업을 지원합니다. 기술ㆍ서비스 고도화 및 체계적인 투자 유치 지원을 희망하는 유망 스타트업을 아래와 같이 모집합니다. ☞ 예비창업자 또는 창업 7년 이내 스타트업 - (중점분야) 우주ㆍ항공, 해양, 친환경ㆍ에너지, AIㆍ빅데이터 ※ 중점분야 이외에도 우수한 역량을 가진 스타트업은 지원 가능 ☞ 창업-BuS DB 등록 및 맞춤형 액셀러레이팅 지원 - 제주센터 직접투자 검토, 후속투자 연계 등 기회 제공(인베스터데이 등, TIPS 등) - 기술 컨설팅 및 분야별 멘토링 지원, 제주센터 프로그램(O/I, 글로벌 등) 지원 우대</div>
+  <div class="cols">
+    <div><h4>Why it fits</h4><ul class="clean"><li>Topic match (빅데이터, AI)</li><li>Open to startups (matched: 스타트업, 예비창업, 창업자, 벤처)</li><li>Founding-age window 7 year(s) — profile is 0.81 year(s) since founding</li><li>Investment/IR support (matched: 후속투자, 직접투자, TIPS)</li><li>Commercialisation/consulting support (matched: 액셀러레이팅, 컨설팅, 멘토링)</li><li>Global/export angle (matched: 글로벌)</li></ul></div>
+    
+  </div>
+  <ul class="notelist"><li>Rolling intake (상시 / 예산 소진 시까지): no fixed closing date</li></ul>
+  <div class="cols">
+    <div><h4>Application checklist</h4><ol class="check"><li>Submit before 예산 소진시까지<span class="basis">announcement</span></li><li>Apply via: 온라인 접수 (구글 폼)<span class="basis">announcement</span></li><li>Download and read: [제주센터]_2026_창업BuS_홍보포스터_2 (2).jpg<span class="basis">attachment</span></li><li>Download and read: 2026년 제주창조경제혁신센터 공동사업「창업-BuS 프로그램」참여기업 모집 공고문(배포용).pdf<span class="basis">attachment</span></li><li>Prepare an IR deck / one-page company profile for screening<span class="basis">goal_alignment</span></li><li>Questions: 제주창조경제혁신센터 창업-BuS 담당자 064-710-1965, arijin@ccei.kr<span class="basis">announcement</span></li></ol></div>
+    <div><div class="docs"><h4>Documents to prepare</h4><span class="doc">사업자등록증명 (Certificate of Business Registration)</span><span class="doc">법인등기부등본 (Corporate Registry Extract)</span><span class="doc">대표자 신분증 (Founder ID)</span><span class="doc">최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)</span><span class="doc">창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)</span><span class="doc">IR deck / company introduction (투자유치 programs)</span></div></div>
+  </div>
+  <div class="verify"><div class="row"><span class="badge muted">Tavily: skipped — no API key</span><span>TAVILY_API_KEY not set — official-source verification skipped (no citations fabricated).</span></div></div>
+  <div class="actions"><a class="btn primary" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117984" target="_blank" rel="noopener noreferrer">Open announcement (BizInfo)</a></div>
+</div>
+<div class="card ranked top">
+  <div class="cardhead">
+    <div class="rank">#2</div>
+    <div class="titleblock">
+      <div class="ptitle">2026년 강원창조경제혁신센터 창업-BuS 프로그램 강원브릿지 화요IR 참여기업 모집 공고</div>
+      <div class="pmeta">중소벤처기업부 · 강원창조경제혁신센터 · 창업</div>
+      <div class="badges">
+        <span class="badge muted">Rolling intake</span>
+        <span class="badge">Period: 상시 접수</span>
+        <span class="badge">Nationwide</span>
+        <span class="badge muted">Rule engine (demo)</span>
+      </div>
+    </div>
+    <div class="scorebox">
+      <div class="score good">79<small>/100</small></div>
+      <div class="pmeta">fit score</div>
+    </div>
+  </div>
+  <div class="bd"><div class="item">Topic fit<b>35 / 45</b></div><div class="item">Stage fit<b>20 / 25</b></div><div class="item">Goal fit<b>18 / 20</b></div><div class="item">Urgency<b>6 / 10</b></div></div>
+  <div class="summary">(재)강원창조경제혁신센터에서는 유망 혁신 창업기업의 연중 상시 발굴과 맞춤형 성장 지원을 위한 창업-BuS(Build up Strategy for Start-ups)프로그램「강원브릿지 화요IR」참여기업을 아래와 같이 모집하오니 창업기업들의 많은 참여바랍니다. ☞ 업력 7년 이내 초격차 분야 창업기업 - 중점분야: 바이오ㆍ헬스 / AIㆍ빅데이터 - 강원 7대 전략산업 우대 : 바이오ㆍ헬스, 반도체, 미래에너지, 미래모빌리티, 방위산업, 기후테크, 푸드테크 ☞ 강원센터 직간접투자 연계검토, 후속 투자 및 TIPS 추천, 강원센터 엑셀러레이팅 지원 - 맞춤형 기술지원 바우처, (중점분야 특화) 전문분야 멘토링, 성장 프로그램(O.I/글로벌등), 지역 혁신기관 연계 지원</div>
+  <div class="cols">
+    <div><h4>Why it fits</h4><ul class="clean"><li>Topic match (빅데이터, AI)</li><li>Open to startups (matched: 창업기업, 벤처)</li><li>Founding-age window 7 year(s) — profile is 0.81 year(s) since founding</li><li>Investment/IR support (matched: TIPS, 투자, IR)</li><li>Commercialisation/consulting support (matched: 기술지원, 바우처, 멘토링)</li><li>Global/export angle (matched: 글로벌)</li></ul></div>
+    
+  </div>
+  <ul class="notelist"><li>Rolling intake (상시 / 예산 소진 시까지): no fixed closing date</li></ul>
+  <div class="cols">
+    <div><h4>Application checklist</h4><ol class="check"><li>Submit before 상시 접수<span class="basis">announcement</span></li><li>Apply via: 온라인 접수(구글폼)<span class="basis">announcement</span></li><li>Download and read: (참고용)IR발표자료 작성가이드.pdf<span class="basis">attachment</span></li><li>Download and read: [창업-BuS]참가신청서및개인정보동의서.hwp<span class="basis">attachment</span></li><li>Download and read: (포스터)강원창조경제_창업버스.jpg<span class="basis">attachment</span></li><li>Prepare an IR deck / one-page company profile for screening<span class="basis">goal_alignment</span></li><li>Questions: 강원창조경제혁신센터 전략투자본부 033-769-1908, 033-248-7932, 7982 / gw119@ccei.kr<span class="basis">announcement</span></li></ol></div>
+    <div><div class="docs"><h4>Documents to prepare</h4><span class="doc">사업자등록증명 (Certificate of Business Registration)</span><span class="doc">법인등기부등본 (Corporate Registry Extract)</span><span class="doc">대표자 신분증 (Founder ID)</span><span class="doc">최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)</span><span class="doc">창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)</span><span class="doc">IR deck / company introduction (투자유치 programs)</span><span class="doc">Application form from the attachment (신청서 양식)</span></div></div>
+  </div>
+  <div class="verify"><div class="row"><span class="badge muted">Tavily: skipped — no API key</span><span>TAVILY_API_KEY not set — official-source verification skipped (no citations fabricated).</span></div></div>
+  <div class="actions"><a class="btn primary" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119170" target="_blank" rel="noopener noreferrer">Open announcement (BizInfo)</a></div>
+</div>
+<div class="card ranked top">
+  <div class="cardhead">
+    <div class="rank">#3</div>
+    <div class="titleblock">
+      <div class="ptitle">2026년 팁스(TIPS) 창업기업 지원계획 수정 공고</div>
+      <div class="pmeta">중소벤처기업부 · 한국엔젤투자협회 · 창업</div>
+      <div class="badges">
+        <span class="badge muted">Deadline unknown</span>
+        <span class="badge">Period: 추후 공지</span>
+        <span class="badge">Nationwide</span>
+        <span class="badge muted">Rule engine (demo)</span>
+      </div>
+    </div>
+    <div class="scorebox">
+      <div class="score good">77<small>/100</small></div>
+      <div class="pmeta">fit score</div>
+    </div>
+  </div>
+  <div class="bd"><div class="item">Topic fit<b>35 / 45</b></div><div class="item">Stage fit<b>20 / 25</b></div><div class="item">Goal fit<b>18 / 20</b></div><div class="item">Urgency<b>4 / 10</b></div></div>
+  <div class="summary">「2026년 팁스(TIPS) 창업기업 지원계획」을 다음과 같이 수정 공고하오니, 프로그램에 참여를 희망하는 창업기업과 운영사는 참고하시기 바랍니다. ☞ (R&amp;D일반트랙) 창업 7년 이내 기업 (신산업 분야기업은 10년 이내까지 인정) - (R&amp;D딥테크트랙) 팁스(일반트랙)를 수행하여 ’완료‘판정을 받은 기업 - (팁스 비R&amp;D 연계사업 창업사업화ㆍ해외마케팅) 2025년까지 팁스 R&amp;D(일반ㆍ딥테크ㆍ글로벌 트랙) 사업의 협약을 완료한 공고 접수 마감일 기준 창업 7년 이내인 기업 ※ 자세한 지원대상 공고문 참조 ☞ 팁스 R&amp;D 일반트랙 최대 8억원, 팁스R&amp;D 딥테크 트랙 최대 15억원, 팁스 비R&amp;D 연계사업 최대 3억원 지원 ※ 자세한 지원 내용 공고문 참조</div>
+  <div class="cols">
+    <div><h4>Why it fits</h4><ul class="clean"><li>Topic match (딥테크)</li><li>Open to startups (matched: 창업기업, 벤처)</li><li>Founding-age window 7 year(s) — profile is 0.81 year(s) since founding</li><li>Investment/IR support (matched: TIPS, 투자, 팁스)</li><li>Commercialisation/consulting support (matched: 사업화, R&amp;D)</li><li>Global/export angle (matched: 글로벌, 해외)</li></ul></div>
+    <div><h4 style="color:#b45309">Check before applying</h4><ul class="warnlist"><li>Deadline not published in the source (status unknown) — check the official announcement</li></ul></div>
+  </div>
+  
+  <div class="cols">
+    <div><h4>Application checklist</h4><ol class="check"><li>Submit before 추후 공지<span class="basis">announcement</span></li><li>Apply via: ※ 팁스 세부사업별 신청방법 상이, 공고문 참조<span class="basis">announcement</span></li><li>Download and read: 2026년_팁스_창업기업_지원계획_수정_공고.pdf<span class="basis">attachment</span></li><li>Download and read: 2026년_팁스_창업기업_지원계획_수정_공고+.pdf<span class="basis">attachment</span></li><li>Prepare an IR deck / one-page company profile for screening<span class="basis">goal_alignment</span></li><li>Verify the flagged eligibility questions against the official announcement<span class="basis">warning</span></li><li>Questions: 중소기업 통합콜센터(국번없이 1357) 및 기관별 문의처 공고문 20p 참조<span class="basis">announcement</span></li></ol></div>
+    <div><div class="docs"><h4>Documents to prepare</h4><span class="doc">사업자등록증명 (Certificate of Business Registration)</span><span class="doc">법인등기부등본 (Corporate Registry Extract)</span><span class="doc">대표자 신분증 (Founder ID)</span><span class="doc">최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)</span><span class="doc">창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)</span><span class="doc">IR deck / company introduction (투자유치 programs)</span></div></div>
+  </div>
+  <div class="verify"><div class="row"><span class="badge muted">Tavily: skipped — no API key</span><span>TAVILY_API_KEY not set — official-source verification skipped (no citations fabricated).</span></div></div>
+  <div class="actions"><a class="btn primary" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119754" target="_blank" rel="noopener noreferrer">Open announcement (BizInfo)</a></div>
+</div>
+<div class="card ranked">
+  <div class="cardhead">
+    <div class="rank">#4</div>
+    <div class="titleblock">
+      <div class="ptitle">2026년 경남 수도권 투자유치 거점센터 데모데이ㆍ멘토링 데이 참기기업 모집 공고</div>
+      <div class="pmeta">경상남도 · 경남창조경제혁신센터 · 창업</div>
+      <div class="badges">
+        <span class="badge muted">Rolling intake</span>
+        <span class="badge">Period: 상시 접수</span>
+        <span class="badge">Nationwide</span>
+        <span class="badge muted">Rule engine (demo)</span>
+      </div>
+    </div>
+    <div class="scorebox">
+      <div class="score good">76<small>/100</small></div>
+      <div class="pmeta">fit score</div>
+    </div>
+  </div>
+  <div class="bd"><div class="item">Topic fit<b>35 / 45</b></div><div class="item">Stage fit<b>20 / 25</b></div><div class="item">Goal fit<b>15 / 20</b></div><div class="item">Urgency<b>6 / 10</b></div></div>
+  <div class="summary">수도권 투자자와의 1:1 매칭부터 비즈니스모델 고도화까지 경남 스타트업의 성공적인 수도권 진출과 투자유치를 위해 경남 수도권 투자유치 거점센터 데모데이, 멘토링데이 참가기업을 모집합니다. ☞ 수도권 진출 및 투자유치 희망 경상남도 소재 업력 7년 이내 스타트업, 본사/지점/사업장을 경상남도에 이전/설립 예정인 타지역 기업, 요건을 충족하는 지역의 예비창업자(팀) ※ 초격차 분야 : 시스템반도체, 바이오ㆍ헬스, 미래모빌리티, 친환경ㆍ에너지, 로봇, 빅데이터ㆍAI, 사이버보안ㆍ네트워크, 우주항공ㆍ해양, 차세대원전, 양자기술 ☞ 상시 IR &#x27;G-Demoday&#x27; 및 기업상담 &#x27;G-Mentoring day&#x27; 지원 - 상시 IR &#x27;G-Demoday&#x27; 지원 : 수도권 주요 AC, VC 초청 IR 피칭 기회 제공, 수도권 투자자와의 1:1 심층 투자 상담 및 피드백, 비즈니스 모델 검증 - 기업상담 &#x27;G-Mentoring day&#x27; 지원 : 1:1 맞춤형 멘토링, 분야별 전문가 매칭, 기업별 실질적 문제해결 및 스케일업 전략 수립 지 …</div>
+  <div class="cols">
+    <div><h4>Why it fits</h4><ul class="clean"><li>Topic match (빅데이터, AI)</li><li>Open to startups (matched: 스타트업, 예비창업, 창업자)</li><li>Founding-age window 7 year(s) — profile is 0.81 year(s) since founding</li><li>Investment/IR support (matched: 투자유치, 데모데이, IR, 피칭)</li><li>Commercialisation/consulting support (matched: 멘토링)</li></ul></div>
+    <div><h4 style="color:#b45309">Check before applying</h4><ul class="warnlist"><li>Title references 경남 although the source marks the program nationwide — confirm residency/registration requirements</li></ul></div>
+  </div>
+  <ul class="notelist"><li>Rolling intake (상시 / 예산 소진 시까지): no fixed closing date</li></ul>
+  <div class="cols">
+    <div><h4>Application checklist</h4><ol class="check"><li>Submit before 상시 접수<span class="basis">announcement</span></li><li>Apply via: 온라인 접수 (구글 폼)<span class="basis">announcement</span></li><li>Download and read: 「경남 수도권 투자유치 거점센터 데모데이. 멘토링 데이」 참기기업 모집 공고.png<span class="basis">attachment</span></li><li>Prepare an IR deck / one-page company profile for screening<span class="basis">goal_alignment</span></li><li>Verify the flagged eligibility questions against the official announcement<span class="basis">warning</span></li><li>Questions: (G-Space@TIPS) 070-8871-3892, scalable.zephyrus@gmail.com<span class="basis">announcement</span></li></ol></div>
+    <div><div class="docs"><h4>Documents to prepare</h4><span class="doc">사업자등록증명 (Certificate of Business Registration)</span><span class="doc">법인등기부등본 (Corporate Registry Extract)</span><span class="doc">대표자 신분증 (Founder ID)</span><span class="doc">최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)</span><span class="doc">창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)</span><span class="doc">IR deck / company introduction (투자유치 programs)</span></div></div>
+  </div>
+  <div class="verify"><div class="row"><span class="badge muted">Tavily: skipped — no API key</span><span>TAVILY_API_KEY not set — official-source verification skipped (no citations fabricated).</span></div></div>
+  <div class="actions"><a class="btn primary" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118858" target="_blank" rel="noopener noreferrer">Open announcement (BizInfo)</a></div>
+</div>
+<div class="card ranked">
+  <div class="cardhead">
+    <div class="rank">#5</div>
+    <div class="titleblock">
+      <div class="ptitle">2026년 Startup:D 창업 BuS 참가자 사전 모집 공고(대전창조경제혁신센터)</div>
+      <div class="pmeta">중소벤처기업부 · 대전창조경제혁신센터 · 창업</div>
+      <div class="badges">
+        <span class="badge muted">Rolling intake</span>
+        <span class="badge">Period: 상시 접수</span>
+        <span class="badge">Nationwide</span>
+        <span class="badge muted">Rule engine (demo)</span>
+      </div>
+    </div>
+    <div class="scorebox">
+      <div class="score good">76<small>/100</small></div>
+      <div class="pmeta">fit score</div>
+    </div>
+  </div>
+  <div class="bd"><div class="item">Topic fit<b>35 / 45</b></div><div class="item">Stage fit<b>20 / 25</b></div><div class="item">Goal fit<b>15 / 20</b></div><div class="item">Urgency<b>6 / 10</b></div></div>
+  <div class="summary">대전창조경제혁신센터 는 연중 상시 공공기술ㆍ우주항공ㆍ로봇ㆍAI 등 유망 스타트업을 상시 발굴하여, 초기 투자부터 TIPS, 후속투자 까지 신속하게 연결하는「2026 년 Startup:D 창업 BuS(Build up Strategy for Startups」프로그램을 운영합니다. ☞ 예비창업자 또는 7 년 이내 창업자 ☞ 기업 IR (Open Window, Open Stage), 액셀러레이팅 (Build-UP, SET-UP), 멘토링, 대전센터 투자검토 ( 직접 · 연계 투자유치 지원 ), 후속투자 (Scale-UP 및 연합 IR 참여 ), 센터 프로그램 연계 등 지원</div>
+  <div class="cols">
+    <div><h4>Why it fits</h4><ul class="clean"><li>Topic match (AI)</li><li>Open to startups (matched: 스타트업, 예비창업, 창업자, 벤처)</li><li>Founding-age window 7 year(s) — profile is 0.81 year(s) since founding</li><li>Investment/IR support (matched: 투자유치, 후속투자, TIPS, IR)</li><li>Commercialisation/consulting support (matched: 액셀러레이팅, 멘토링)</li></ul></div>
+    
+  </div>
+  <ul class="notelist"><li>Rolling intake (상시 / 예산 소진 시까지): no fixed closing date</li></ul>
+  <div class="cols">
+    <div><h4>Application checklist</h4><ol class="check"><li>Submit before 상시 접수<span class="basis">announcement</span></li><li>Apply via: 온라인 접수(구글 폼)<span class="basis">announcement</span></li><li>Download and read: 2026년 StartupD 창업 BuS 참가자 사전 모집 공고.png<span class="basis">attachment</span></li><li>Prepare an IR deck / one-page company profile for screening<span class="basis">goal_alignment</span></li><li>Questions: 대전창조경제혁신센터 투자전략실 042-385-0796, dci_invest@ccei.kr<span class="basis">announcement</span></li></ol></div>
+    <div><div class="docs"><h4>Documents to prepare</h4><span class="doc">사업자등록증명 (Certificate of Business Registration)</span><span class="doc">법인등기부등본 (Corporate Registry Extract)</span><span class="doc">대표자 신분증 (Founder ID)</span><span class="doc">최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)</span><span class="doc">창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)</span><span class="doc">IR deck / company introduction (투자유치 programs)</span></div></div>
+  </div>
+  <div class="verify"><div class="row"><span class="badge muted">Tavily: skipped — no API key</span><span>TAVILY_API_KEY not set — official-source verification skipped (no citations fabricated).</span></div></div>
+  <div class="actions"><a class="btn primary" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119051" target="_blank" rel="noopener noreferrer">Open announcement (BizInfo)</a></div>
+</div>
+<div class="card ranked">
+  <div class="cardhead">
+    <div class="rank">#6</div>
+    <div class="titleblock">
+      <div class="ptitle">2026년 창업BuS in 세종 수요투자 라운드 참여기업 상시 모집 공고</div>
+      <div class="pmeta">중소벤처기업부 · 세종창조경제혁신센터 · 창업</div>
+      <div class="badges">
+        <span class="badge muted">Rolling intake</span>
+        <span class="badge">Period: 상시 접수</span>
+        <span class="badge">Nationwide</span>
+        <span class="badge muted">Rule engine (demo)</span>
+      </div>
+    </div>
+    <div class="scorebox">
+      <div class="score good">76<small>/100</small></div>
+      <div class="pmeta">fit score</div>
+    </div>
+  </div>
+  <div class="bd"><div class="item">Topic fit<b>35 / 45</b></div><div class="item">Stage fit<b>20 / 25</b></div><div class="item">Goal fit<b>15 / 20</b></div><div class="item">Urgency<b>6 / 10</b></div></div>
+  <div class="summary">세종창조경제혁신센터는 성장 가능성 있는 창업기업을 발굴하고, 투자유치 역량 강화를 지원하기 위해 「2026 창업-BuS in 세종 수요투자라운드」 참여기업을 상시 모집 합니다. ☞ 창업 7년 이내 투자유치 희망기업 ※ AI-빅데이터, GovTech 등 딥테크 우대 ☞ 전문가 진단 및 맞춤형 멘토링, IR 피칭 기회 및 투자 미팅, 후속 성장 사업화 및 투자 검토 지원 ※ 기업 역량에 따라 단계별 맞춤형 지원 가능</div>
+  <div class="cols">
+    <div><h4>Why it fits</h4><ul class="clean"><li>Topic match (빅데이터, 딥테크, AI)</li><li>Open to startups (matched: 창업기업, 벤처)</li><li>Founding-age window 7 year(s) — profile is 0.81 year(s) since founding</li><li>Investment/IR support (matched: 투자유치, IR, 피칭)</li><li>Commercialisation/consulting support (matched: 사업화, 멘토링)</li></ul></div>
+    <div><h4 style="color:#b45309">Check before applying</h4><ul class="warnlist"><li>Title references 세종 although the source marks the program nationwide — confirm residency/registration requirements</li></ul></div>
+  </div>
+  <ul class="notelist"><li>Rolling intake (상시 / 예산 소진 시까지): no fixed closing date</li></ul>
+  <div class="cols">
+    <div><h4>Application checklist</h4><ol class="check"><li>Submit before 상시 접수<span class="basis">announcement</span></li><li>Apply via: 온라인 접수 (세종창업온 홈페이지)<span class="basis">announcement</span></li><li>Download and read: [세종창조경제혁신센터] 2026 창업-BuS in 세종 수요투자라운드(미니IR피칭) 신청 안내.pdf<span class="basis">attachment</span></li><li>Prepare an IR deck / one-page company profile for screening<span class="basis">goal_alignment</span></li><li>Verify the flagged eligibility questions against the official announcement<span class="basis">warning</span></li><li>Questions: 세종창조경제혁신센터 044-999-0003<span class="basis">announcement</span></li></ol></div>
+    <div><div class="docs"><h4>Documents to prepare</h4><span class="doc">사업자등록증명 (Certificate of Business Registration)</span><span class="doc">법인등기부등본 (Corporate Registry Extract)</span><span class="doc">대표자 신분증 (Founder ID)</span><span class="doc">최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)</span><span class="doc">창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)</span><span class="doc">IR deck / company introduction (투자유치 programs)</span></div></div>
+  </div>
+  <div class="verify"><div class="row"><span class="badge muted">Tavily: not run</span><span>Verification is limited to the top eligible programs (--verify-top).</span></div></div>
+  <div class="actions"><a class="btn primary" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122229" target="_blank" rel="noopener noreferrer">Open announcement (BizInfo)</a></div>
+</div>
+<div class="card ranked">
+  <div class="cardhead">
+    <div class="rank">#7</div>
+    <div class="titleblock">
+      <div class="ptitle">2026년 울산창조경제혁신센터 U-OASIS 프로그램 참가기업 모집 공고</div>
+      <div class="pmeta">중소벤처기업부 · 울산창조경제혁신센터 · 창업</div>
+      <div class="badges">
+        <span class="badge muted">Rolling intake</span>
+        <span class="badge">Period: 상시 접수</span>
+        <span class="badge">Nationwide</span>
+        <span class="badge muted">Rule engine (demo)</span>
+      </div>
+    </div>
+    <div class="scorebox">
+      <div class="score good">76<small>/100</small></div>
+      <div class="pmeta">fit score</div>
+    </div>
+  </div>
+  <div class="bd"><div class="item">Topic fit<b>35 / 45</b></div><div class="item">Stage fit<b>20 / 25</b></div><div class="item">Goal fit<b>15 / 20</b></div><div class="item">Urgency<b>6 / 10</b></div></div>
+  <div class="summary">울산창조경제혁신센터에서 초격차 10대 분야 등 전분야 딥테크/초기 스타트업을 대상으로 &#x27;2026 울산창조경제혁신센터 U-OASIS 프로그램&#x27;을 모집합니다. ☞ 업력 7년 이내 딥테크 / 초기 스타트업 ☞ 연중 상시/정기 IR 기회 제공, 맞춤형 바우처(크레딧) 지원, 직ㆍ간접 투자, TIPS(일반형 또는 딥테크) 추천, 후속투자, 오픈이노베이션 추천</div>
+  <div class="cols">
+    <div><h4>Why it fits</h4><ul class="clean"><li>Topic match (딥테크)</li><li>Open to startups (matched: 스타트업, 벤처)</li><li>Founding-age window 7 year(s) — profile is 0.81 year(s) since founding</li><li>Investment/IR support (matched: 후속투자, TIPS, IR)</li><li>Commercialisation/consulting support (matched: 바우처, 크레딧)</li></ul></div>
+    
+  </div>
+  <ul class="notelist"><li>Rolling intake (상시 / 예산 소진 시까지): no fixed closing date</li></ul>
+  <div class="cols">
+    <div><h4>Application checklist</h4><ol class="check"><li>Submit before 상시 접수<span class="basis">announcement</span></li><li>Apply via: 온라인 접수 (구글폼)<span class="basis">announcement</span></li><li>Download and read: 26년_창업BuS_홍보포스터-_복사본.pdf<span class="basis">attachment</span></li><li>Prepare an IR deck / one-page company profile for screening<span class="basis">goal_alignment</span></li><li>Questions: 울산창조경제혁신센터 투자관리팀 052-230-3421, leesh@ccei.kr<span class="basis">announcement</span></li></ol></div>
+    <div><div class="docs"><h4>Documents to prepare</h4><span class="doc">사업자등록증명 (Certificate of Business Registration)</span><span class="doc">법인등기부등본 (Corporate Registry Extract)</span><span class="doc">대표자 신분증 (Founder ID)</span><span class="doc">최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)</span><span class="doc">창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)</span><span class="doc">IR deck / company introduction (투자유치 programs)</span></div></div>
+  </div>
+  <div class="verify"><div class="row"><span class="badge muted">Tavily: not run</span><span>Verification is limited to the top eligible programs (--verify-top).</span></div></div>
+  <div class="actions"><a class="btn primary" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124279" target="_blank" rel="noopener noreferrer">Open announcement (BizInfo)</a></div>
+</div>
+<div class="card ranked">
+  <div class="cardhead">
+    <div class="rank">#8</div>
+    <div class="titleblock">
+      <div class="ptitle">2026년 전남 창업BuS 프로그램 창업기업 모집 공고</div>
+      <div class="pmeta">중소벤처기업부 · 전남창조경제혁신센터 · 창업</div>
+      <div class="badges">
+        <span class="badge muted">Deadline unknown</span>
+        <span class="badge">Period: 선착순 접수</span>
+        <span class="badge">Nationwide</span>
+        <span class="badge muted">Rule engine (demo)</span>
+      </div>
+    </div>
+    <div class="scorebox">
+      <div class="score good">74<small>/100</small></div>
+      <div class="pmeta">fit score</div>
+    </div>
+  </div>
+  <div class="bd"><div class="item">Topic fit<b>35 / 45</b></div><div class="item">Stage fit<b>20 / 25</b></div><div class="item">Goal fit<b>15 / 20</b></div><div class="item">Urgency<b>4 / 10</b></div></div>
+  <div class="summary">전남창조경제혁신센터에서 운영 중인 2026년 전남 창업 BuS 참여기업을 아래와 같이 모집합니다. ☞ 에너지ㆍAIㆍ바이오ㆍ의료 등 스타트업(예비창업자(팀) 또는 7년 이내 창업기업) ☞ IR 피칭기회 제공, 액셀러레이팅(멘토링, IR Batch 프로그램 등) 지원 검토, 전남창조경제혁신센터 직접투자(Seed) 검토, 투자 후 TIPS/LIPS 연계 검토 등 지원</div>
+  <div class="cols">
+    <div><h4>Why it fits</h4><ul class="clean"><li>Topic match (AI)</li><li>Open to startups (matched: 창업기업, 스타트업, 예비창업, 창업자)</li><li>Founding-age window 7 year(s) — profile is 0.81 year(s) since founding</li><li>Investment/IR support (matched: 직접투자, TIPS, IR, 피칭)</li><li>Commercialisation/consulting support (matched: 액셀러레이팅, 멘토링)</li></ul></div>
+    <div><h4 style="color:#b45309">Check before applying</h4><ul class="warnlist"><li>Deadline not published in the source (status unknown) — check the official announcement</li><li>Title references 전남 although the source marks the program nationwide — confirm residency/registration requirements</li></ul></div>
+  </div>
+  
+  <div class="cols">
+    <div><h4>Application checklist</h4><ol class="check"><li>Submit before 선착순 접수<span class="basis">announcement</span></li><li>Apply via: 온라인 접수 (구글폼)<span class="basis">announcement</span></li><li>Download and read: 붙임2. 「2026년 전남 창업 BuS」 참여기업 참가 신청서 각 1부.hwp<span class="basis">attachment</span></li><li>Download and read: 붙임1. 「2026년 전남 창업 BuS」 참여기업 모집 공고문.hwp<span class="basis">attachment</span></li><li>Prepare an IR deck / one-page company profile for screening<span class="basis">goal_alignment</span></li><li>Verify the flagged eligibility questions against the official announcement<span class="basis">warning</span></li><li>Questions: 전남창조경제혁신센터 투자팀 061-661-1947, aaaa@ccei.kr<span class="basis">announcement</span></li></ol></div>
+    <div><div class="docs"><h4>Documents to prepare</h4><span class="doc">사업자등록증명 (Certificate of Business Registration)</span><span class="doc">법인등기부등본 (Corporate Registry Extract)</span><span class="doc">대표자 신분증 (Founder ID)</span><span class="doc">최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)</span><span class="doc">창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)</span><span class="doc">IR deck / company introduction (투자유치 programs)</span><span class="doc">Application form from the attachment (신청서 양식)</span></div></div>
+  </div>
+  <div class="verify"><div class="row"><span class="badge muted">Tavily: not run</span><span>Verification is limited to the top eligible programs (--verify-top).</span></div></div>
+  <div class="actions"><a class="btn primary" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120946" target="_blank" rel="noopener noreferrer">Open announcement (BizInfo)</a></div>
+</div>
+<div class="card ranked">
+  <div class="cardhead">
+    <div class="rank">#9</div>
+    <div class="titleblock">
+      <div class="ptitle">2026년 인천창조경제혁신센터 창업-BuS 프로그램 참여기업 모집 공고</div>
+      <div class="pmeta">인천광역시 · 인천창조경제혁신센터 · 창업</div>
+      <div class="badges">
+        <span class="badge muted">Rolling intake</span>
+        <span class="badge">Period: 상시 접수</span>
+        <span class="badge">Nationwide</span>
+        <span class="badge muted">Rule engine (demo)</span>
+      </div>
+    </div>
+    <div class="scorebox">
+      <div class="score mid">51<small>/100</small></div>
+      <div class="pmeta">fit score</div>
+    </div>
+  </div>
+  <div class="bd"><div class="item">Topic fit<b>10 / 45</b></div><div class="item">Stage fit<b>20 / 25</b></div><div class="item">Goal fit<b>15 / 20</b></div><div class="item">Urgency<b>6 / 10</b></div></div>
+  <div class="summary">연중 상시 우수 스타트업 발굴 및 맞춤형 지원을 위한 &#x27;2026년도 인천창조경제혁신센터 창업-BuS(Build up Strategy for Start-ups) 프로그램&#x27; 참가 기업을 아래와 같이 모집합니다. 창업 기업들의 많은 참여 바랍니다 ☞ 초격차 분야 업력 7년 이내 창업기업(공고일 기준) ☞ 맞춤형 전문가 컨설팅(바우처 형태), 센터 직접 투자 및 외부 투자 유치, 내부 프로그램(TIPS, 대중견 OI프로그램 등) 연계 및 참여 우대, 전국 센터 연합 IR 참석 및 후속투자 기회 제공 등 지원</div>
+  <div class="cols">
+    <div><h4>Why it fits</h4><ul class="clean"><li>Topic match (플랫폼)</li><li>Open to startups (matched: 창업기업, 스타트업)</li><li>Founding-age window 7 year(s) — profile is 0.81 year(s) since founding</li><li>Investment/IR support (matched: 후속투자, TIPS, IR)</li><li>Commercialisation/consulting support (matched: 바우처, 컨설팅)</li></ul></div>
+    
+  </div>
+  <ul class="notelist"><li>Rolling intake (상시 / 예산 소진 시까지): no fixed closing date</li></ul>
+  <div class="cols">
+    <div><h4>Application checklist</h4><ol class="check"><li>Submit before 상시 접수<span class="basis">announcement</span></li><li>Apply via: 온라인 접수 (인천창업플랫폼) ※ 자세한 신청방법 공고문 참조<span class="basis">announcement</span></li><li>Download and read: [양식] 「인천창조경제혁신센터 창업-BuS」 프로그램 참가 신청서.hwp<span class="basis">attachment</span></li><li>Download and read: [공고문] 2026년 인천창조경제혁신센터 창업-BuS 공고문.pdf<span class="basis">attachment</span></li><li>Prepare an IR deck / one-page company profile for screening<span class="basis">goal_alignment</span></li><li>Questions: 인천창조경제혁신센터 투자본부 투자2팀 032-458-5073, iccei_bus@ccei.kr<span class="basis">announcement</span></li></ol></div>
+    <div><div class="docs"><h4>Documents to prepare</h4><span class="doc">사업자등록증명 (Certificate of Business Registration)</span><span class="doc">법인등기부등본 (Corporate Registry Extract)</span><span class="doc">대표자 신분증 (Founder ID)</span><span class="doc">최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)</span><span class="doc">창업일 증빙 (e.g. 법인등기부등본 / 창업기업 확인서)</span><span class="doc">IR deck / company introduction (투자유치 programs)</span><span class="doc">Application form from the attachment (신청서 양식)</span></div></div>
+  </div>
+  <div class="verify"><div class="row"><span class="badge muted">Tavily: not run</span><span>Verification is limited to the top eligible programs (--verify-top).</span></div></div>
+  <div class="actions"><a class="btn primary" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119999" target="_blank" rel="noopener noreferrer">Open announcement (BizInfo)</a></div>
+</div>
+<div class="card ranked">
+  <div class="cardhead">
+    <div class="rank">#10</div>
+    <div class="titleblock">
+      <div class="ptitle">2026년 중앙부처 및 지자체 창업지원사업 통합 공고</div>
+      <div class="pmeta">중소벤처기업부 · 직접수행 · 창업</div>
+      <div class="badges">
+        <span class="badge muted">Deadline unknown</span>
+        <span class="badge">Period: 추후 공지</span>
+        <span class="badge">Nationwide</span>
+        <span class="badge muted">Rule engine (demo)</span>
+      </div>
+    </div>
+    <div class="scorebox">
+      <div class="score low">39<small>/100</small></div>
+      <div class="pmeta">fit score</div>
+    </div>
+  </div>
+  <div class="bd"><div class="item">Topic fit<b>10 / 45</b></div><div class="item">Stage fit<b>15 / 25</b></div><div class="item">Goal fit<b>10 / 20</b></div><div class="item">Urgency<b>4 / 10</b></div></div>
+  <div class="summary">「중소기업창업 지원법」 제14조(창업정책정보의 수집 및 제공)에 따라 2026년 창업지원사업을 공고하오니, 창업기업 및 예비창업자의 적극적인 참여를 바랍니다. ☞ 창업자 및 예비창업자 등 ※ 자세한 지원대상 공고문 참조 ☞ 사업화, 시설ㆍ공간ㆍ보육, 멘토링ㆍ컨설팅ㆍ교육, 행사ㆍ네트워크, 글로벌 진출, 융자, 기술개발(R&amp;D), 인력 등 유형별 창업지원 ※ 자세한 지원내용 공고문 참조</div>
+  <div class="cols">
+    <div><h4>Why it fits</h4><ul class="clean"><li>Topic match (기술)</li><li>Open to startups (matched: 창업기업, 예비창업, 창업자, 벤처)</li><li>Commercialisation/consulting support (matched: 기술개발, 사업화, R&amp;D, 컨설팅, 멘토링)</li><li>Global/export angle (matched: 글로벌, 수출)</li></ul></div>
+    <div><h4 style="color:#b45309">Check before applying</h4><ul class="warnlist"><li>Deadline not published in the source (status unknown) — check the official announcement</li><li>Umbrella notice: individual programs are announced separately — pick a specific sub-program</li></ul></div>
+  </div>
+  
+  <div class="cols">
+    <div><h4>Application checklist</h4><ol class="check"><li>Submit before 추후 공지<span class="basis">announcement</span></li><li>Apply via: 온라인 접수 (K-Startup 포털 및 각 기관 홈페이지 등) ※ 사업별 별도 공고예정으로, 신청자격 등을 확인하여 개별 신청<span class="basis">announcement</span></li><li>Download and read: (공고문)_2026년도_중앙부처_및_지자체_창업지원사업_통합공고문(제2025-648호_2025.12.19.).pdf<span class="basis">attachment</span></li><li>Verify the flagged eligibility questions against the official announcement<span class="basis">warning</span></li><li>Questions: 국번없이 1357 및 각 지원사업 모집 공고문 참조<span class="basis">announcement</span></li></ol></div>
+    <div><div class="docs"><h4>Documents to prepare</h4><span class="doc">사업자등록증명 (Certificate of Business Registration)</span><span class="doc">법인등기부등본 (Corporate Registry Extract)</span><span class="doc">대표자 신분증 (Founder ID)</span><span class="doc">최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)</span></div></div>
+  </div>
+  <div class="verify"><div class="row"><span class="badge muted">Tavily: not run</span><span>Verification is limited to the top eligible programs (--verify-top).</span></div></div>
+  <div class="actions"><a class="btn primary" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000116904" target="_blank" rel="noopener noreferrer">Open announcement (BizInfo)</a></div>
+</div>
+<div class="card ranked">
+  <div class="cardhead">
+    <div class="rank">#11</div>
+    <div class="titleblock">
+      <div class="ptitle">2026년 울산 남구 청년창업점포 지원사업 참여자 모집 공고</div>
+      <div class="pmeta">울산광역시 · 기초자치단체 · 창업</div>
+      <div class="badges">
+        <span class="badge warn">D-1</span>
+        <span class="badge">Period: 2026-12-01 ~ 2026-12-24</span>
+        <span class="badge">Nationwide</span>
+        <span class="badge muted">Rule engine (demo)</span>
+      </div>
+    </div>
+    <div class="scorebox">
+      <div class="score low">37<small>/100</small></div>
+      <div class="pmeta">fit score</div>
+    </div>
+  </div>
+  <div class="bd"><div class="item">Topic fit<b>0 / 45</b></div><div class="item">Stage fit<b>20 / 25</b></div><div class="item">Goal fit<b>7 / 20</b></div><div class="item">Urgency<b>10 / 10</b></div></div>
+  <div class="summary">울산광역시 남구는 예비ㆍ초기 청년 창업가의 실질적 성장을 위한 맞춤형 지원(임차료, 컨설팅, 마케팅 등)을 제공하는 2027년「청년 창업점포 지원사업」참여자를 다음과 같이 모집합니다. ☞ 19 ~ 39세 청년창업가 공고일 기준(1986. 12. 2. ~ 2007. 12. 1.) - 울산 남구에서 창업을 희망하는 예비 창업자 및 초기 창업자 ※ 타 지역 거주자의 경우, 울산 남구에 사업자등록 및 사업 영위가 가능한 자에 한하여 지원 가능 ☞ 임차료, 컨설팅, 마케팅 지원 - (임차료) 월 임차료의 50% 범위 내 최대 80만원(최대 12개월) - (컨설팅) 세무회계ㆍ마케팅 등 분야별 전문가 컨설팅(연 2회) - (마케팅) 마케팅ㆍ판로개척 비용(연 1회, 최대 50만원)</div>
+  <div class="cols">
+    <div><h4>Why it fits</h4><ul class="clean"><li>Open to startups (matched: 예비창업, 창업자)</li><li>Age requirement met (19 ~ 39세; profile age: 34)</li><li>Commercialisation/consulting support (matched: 컨설팅)</li></ul></div>
+    <div><h4 style="color:#b45309">Check before applying</h4><ul class="warnlist"><li>Title references 울산 although the source marks the program nationwide — confirm residency/registration requirements</li><li>Supports a physical storefront/lease (점포·임차료) — confirm it fits an online/AI product</li></ul></div>
+  </div>
+  
+  <div class="cols">
+    <div><h4>Application checklist</h4><ol class="check"><li>Submit before 2026-12-24 (D-1)<span class="basis">announcement</span></li><li>Apply via: 방문 또는 이메일 접수 - 접수처 : 울산광역시 남구 삼산로 169번길 44 일자리종합센터 3층 창업지원센터(달동, 한전맞은편) - 이메일 : 4song23@korea.kr ※ 이메일 수신여부를 전화(052-226-3273)로 반드시 확인<span class="basis">announcement</span></li><li>Download and read: [붙임 1] 신청서식(1~4).hwpx<span class="basis">attachment</span></li><li>Download and read: [붙임 2] 제외 업종.hwpx<span class="basis">attachment</span></li><li>Download and read: 2027년「청년창업점포 지원사업」참여자 모집 공고.hwpx<span class="basis">attachment</span></li><li>Verify the flagged eligibility questions against the official announcement<span class="basis">warning</span></li><li>Questions: 울산광역시 남구 일자리청년과, 일자리종합센터 052-226-3273, 3184<span class="basis">announcement</span></li></ol></div>
+    <div><div class="docs"><h4>Documents to prepare</h4><span class="doc">사업자등록증명 (Certificate of Business Registration)</span><span class="doc">법인등기부등본 (Corporate Registry Extract)</span><span class="doc">대표자 신분증 (Founder ID)</span><span class="doc">최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)</span><span class="doc">Application form from the attachment (신청서 양식)</span></div></div>
+  </div>
+  <div class="verify"><div class="row"><span class="badge muted">Tavily: not run</span><span>Verification is limited to the top eligible programs (--verify-top).</span></div></div>
+  <div class="actions"><a class="btn primary" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128224" target="_blank" rel="noopener noreferrer">Open announcement (BizInfo)</a></div>
+</div>
+<div class="card ranked">
+  <div class="cardhead">
+    <div class="rank">#12</div>
+    <div class="titleblock">
+      <div class="ptitle">2026년 스타트업 법률지원사업 참여기업 모집 수정 공고</div>
+      <div class="pmeta">중소벤처기업부 · 창업진흥원 · 창업</div>
+      <div class="badges">
+        <span class="badge muted">Rolling intake</span>
+        <span class="badge">Period: 예산 소진시까지</span>
+        <span class="badge">Nationwide</span>
+        <span class="badge muted">Rule engine (demo)</span>
+      </div>
+    </div>
+    <div class="scorebox">
+      <div class="score low">36<small>/100</small></div>
+      <div class="pmeta">fit score</div>
+    </div>
+  </div>
+  <div class="bd"><div class="item">Topic fit<b>10 / 45</b></div><div class="item">Stage fit<b>15 / 25</b></div><div class="item">Goal fit<b>5 / 20</b></div><div class="item">Urgency<b>6 / 10</b></div></div>
+  <div class="summary">창업기업의 법률ㆍ규제 애로해소 지원을 위한 「2026년 스타트업 법률 지원」계획을 다음과 같이 수정 공고합니다. ☞ 기술창업기반 예비창업자 및 창업기업 ☞ 「스타트업 원스톱 지원센터」자문단 소속 변호사를 통한 온라인 법률상담 서비스(지원기업별 최대 300만원(신청건별 최대 100만원)) 지원 - 법률(국내) : 기업 경영 전반에 관한 법률 상담 - 법률(해외) : 해외진출국에 대한 현지 법령 검토 등 ※ 자세한 지원내용 공고문 참조</div>
+  <div class="cols">
+    <div><h4>Why it fits</h4><ul class="clean"><li>Topic match (기술)</li><li>Open to startups (matched: 창업기업, 스타트업, 예비창업, 창업자)</li><li>Global/export angle (matched: 해외)</li><li>Legal/regulatory support (matched: 법률, 규제)</li></ul></div>
+    
+  </div>
+  <ul class="notelist"><li>Rolling intake (상시 / 예산 소진 시까지): no fixed closing date</li></ul>
+  <div class="cols">
+    <div><h4>Application checklist</h4><ol class="check"><li>Submit before 예산 소진시까지<span class="basis">announcement</span></li><li>Apply via: 온라인 접수 (K-Startup 누리집)<span class="basis">announcement</span></li><li>Download and read: 2026년_스타트업_법률지원사업_참여기업_모집_공고(수정).pdf<span class="basis">attachment</span></li><li>Download and read: 2026년_스타트업_법률지원사업_참여기업_모집_공고(수정).hwpx<span class="basis">attachment</span></li><li>List your legal/regulatory questions for the consultation<span class="basis">goal_alignment</span></li><li>Questions: 창업진흥원 원스톱지원실 044-410-1753, 1745 / onestop@kised.or.kr<span class="basis">announcement</span></li></ol></div>
+    <div><div class="docs"><h4>Documents to prepare</h4><span class="doc">사업자등록증명 (Certificate of Business Registration)</span><span class="doc">법인등기부등본 (Corporate Registry Extract)</span><span class="doc">대표자 신분증 (Founder ID)</span><span class="doc">최근 재무제표 또는 부가가치세 과세표준증명 (Recent financials; zero-revenue startups should ask the agency what to submit)</span></div></div>
+  </div>
+  <div class="verify"><div class="row"><span class="badge muted">Tavily: not run</span><span>Verification is limited to the top eligible programs (--verify-top).</span></div></div>
+  <div class="actions"><a class="btn primary" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121175" target="_blank" rel="noopener noreferrer">Open announcement (BizInfo)</a></div>
+</div>
+  </div>
+
+  <div class="section"><h2>Disqualified programs</h2><div class="sub">18 program(s) excluded by a hard eligibility rule. "Fit" is the raw rule score before disqualification.</div><table class="dq"><thead><tr><th>Program</th><th>Application period</th><th style="text-align:right">Fit</th><th>Disqualifier(s)</th></tr></thead><tbody><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118350" target="_blank" rel="noopener noreferrer">2026년 장애인 창업 컨설팅지원 대상자 모집 공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">장애인기업종합지원센터</div></td><td>예산 소진시까지</td><td style="text-align:right">80</td><td class="reason">Targets founders with disabilities only (장애인 창업)</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123753" target="_blank" rel="noopener noreferrer">[경기] 안산시 2026년 특화역량 BI 육성지원사업 ICTㆍSW 창업 컨설팅 지원 참여기업 모집 공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">경기테크노파크</div></td><td>2026-06-29 ~ 2026-12-31</td><td style="text-align:right">75</td><td class="reason">Region restricted to 경기 (profile region: 서울)</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119567" target="_blank" rel="noopener noreferrer">2026년 농식품 크라우드펀딩 지원사업 공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">농업정책보험금융원</div></td><td>2026-02-03 ~ 2026-12-31</td><td style="text-align:right">53</td><td class="reason">Agriculture/fishery-focused program (농식품) — outside the founder&#x27;s industry</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118943" target="_blank" rel="noopener noreferrer">[경기] 2026년 기술이전 창업지원사업 필요기술 발굴지원 공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">경기테크노파크</div></td><td>2026-02-13 ~ 2026-12-31</td><td style="text-align:right">45</td><td class="reason">Region restricted to 경기 (profile region: 서울)</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121247" target="_blank" rel="noopener noreferrer">[전남] 2026년 3D프린팅 모형설계 및 후가공 수혜기업 모집 공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">전남테크노파크</div></td><td>예산 소진시 까지</td><td style="text-align:right">40</td><td class="reason">Region restricted to 광주, 전남 (profile region: 서울)</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123091" target="_blank" rel="noopener noreferrer">[제주] 2026년 해양수산 창업투자 지원센터사업 수혜기업 모집 재공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">제주테크노파크</div></td><td>상시 접수</td><td style="text-align:right">36</td><td class="reason">Region restricted to 제주 (profile region: 서울)<br>Agriculture/fishery-focused program (해양수산) — outside the founder&#x27;s industry</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336" target="_blank" rel="noopener noreferrer">2027년 희망리턴패키지 재기사업화(재창업) 홈플러스 피해 소상공인 지원 모집 공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">소상공인시장진흥공단</div></td><td>2026-12-09 ~ 2026-12-23</td><td style="text-align:right">32</td><td class="reason">Targets 소상공인 (small business owners) — profile is a corporation/startup</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128302" target="_blank" rel="noopener noreferrer">[강원] 태백시 청년 창업자 DB 및 홍보 운영 참여 기업 모집 공고(태백청년센터)</a><div style="color:#64748b;font-weight:400;margin-top:3px">강원특별자치도경제진흥원</div></td><td>2026-12-07 ~ 2027-10-29</td><td style="text-align:right">31</td><td class="reason">Region restricted to 강원 (profile region: 서울)</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125770" target="_blank" rel="noopener noreferrer">[경남] 함양군 2026년 3차 소규모 창업자 초기 창업자금 지원 사업 모집 공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">기초자치단체</div></td><td>예산 소진시까지</td><td style="text-align:right">29</td><td class="reason">Region restricted to 경남 (profile region: 서울)</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128490" target="_blank" rel="noopener noreferrer">[서울] 노원구 청년가게 2호점 및 16호점 카페 청년창업자 모집 재공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">기초자치단체</div></td><td>2026-12-16 ~ 2026-12-30</td><td style="text-align:right">29</td><td class="reason">Offline cafe storefront program (카페) — not a fit for an AI/software product</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128340" target="_blank" rel="noopener noreferrer">[강원] 2027년 석탄산업전환지역 창업활성화 지원사업 모집 공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">강원특별자치도경제진흥원</div></td><td>2026-12-10 ~ 2027-01-08</td><td style="text-align:right">28</td><td class="reason">Region restricted to 강원 (profile region: 서울)</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124471" target="_blank" rel="noopener noreferrer">[경기] 2026년 생애 최초 경영안정화 교육지원 모집 공고(경기도 중장년 최초 창업 지원)</a><div style="color:#64748b;font-weight:400;margin-top:3px">경기도시장상권진흥원</div></td><td>모집 완료시</td><td style="text-align:right">26</td><td class="reason">Region restricted to 경기 (profile region: 서울)<br>Targets 중장년 (40+) founders (profile age: 34)</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125634" target="_blank" rel="noopener noreferrer">[강원] 2026년 지역 여성 창업기업 초기물품 지원사업 참여기업 모집 정정 공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">강원특별자치도경제진흥원</div></td><td>예산 소진시까지</td><td style="text-align:right">26</td><td class="reason">Region restricted to 강원 (profile region: 서울)<br>Targets women founders only (여성 창업)</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128406" target="_blank" rel="noopener noreferrer">[충남] 태안군 2027년 청년어촌정착 지원사업 모집 공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">기초자치단체</div></td><td>2026-12-15 ~ 2027-01-04</td><td style="text-align:right">25</td><td class="reason">Region restricted to 충남 (profile region: 서울)<br>Agriculture/fishery-focused program (어촌) — outside the founder&#x27;s industry</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128405" target="_blank" rel="noopener noreferrer">[충남] 청양군 청년창업공간 누구나가게 본점ㆍ정산점 A구역 창업도전자 모집 공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">기초자치단체</div></td><td>2026-12-14 ~ 2026-12-24</td><td style="text-align:right">15</td><td class="reason">Region restricted to 충남 (profile region: 서울)</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127669" target="_blank" rel="noopener noreferrer">2027년 충북 청년농업인 스마트팜 창업 지원사업 공모</a><div style="color:#64748b;font-weight:400;margin-top:3px">직접수행</div></td><td>2026-11-09 ~ 2026-12-31</td><td style="text-align:right">13</td><td class="reason">Agriculture/fishery-focused program (농업인, 스마트팜) — outside the founder&#x27;s industry</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128437" target="_blank" rel="noopener noreferrer">[경북] 경주시 2026년 2차 청년 新골든 창업특구 조성사업 6차년도 청년참여자(팀) 추가모집 공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">기초자치단체</div></td><td>2026-12-11 ~ 2026-12-31</td><td style="text-align:right">13</td><td class="reason">Region restricted to 경북 (profile region: 서울)</td></tr><tr><td class="t"><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117277" target="_blank" rel="noopener noreferrer">[경남] 하동군 2026년 소상공인 생애 첫 창업 지원사업 공고</a><div style="color:#64748b;font-weight:400;margin-top:3px">기초자치단체</div></td><td>예산 소진시까지</td><td style="text-align:right">6</td><td class="reason">Region restricted to 경남 (profile region: 서울)<br>Targets 소상공인 (small business owners) — profile is a corporation/startup</td></tr></tbody></table></div>
+
+  <footer>
+    Generated by GrantScout v0.1.0 · Data source: Apify Actor <a href="https://apify.com/kaelbuilds/korea-support-programs" target="_blank" rel="noopener noreferrer">kaelbuilds/korea-support-programs</a> (기업마당 BizInfo) · MIT License · Informational only, not legal or financial advice.
+  </footer>
+</div>
+</body>
+</html>

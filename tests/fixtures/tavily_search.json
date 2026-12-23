@@ -1,0 +1,18 @@
+{
+  "query": "테스트 공고 공고",
+  "results": [
+    {
+      "title": "Blog review of the program",
+      "url": "https://blog.example.com/review-123",
+      "content": "A third-party blog review of the announcement.",
+      "score": 0.41
+    },
+    {
+      "title": "기업마당 공고 상세",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_TEST",
+      "content": "공고 상세 페이지 — 신청기간 2026-12-01 ~ 2026-12-31",
+      "score": 0.92
+    }
+  ],
+  "response_time": 0.55
+}

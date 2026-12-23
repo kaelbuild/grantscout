@@ -1,0 +1,12 @@
+{
+  "keywords": [],
+  "category": "09",
+  "region": "ALL",
+  "jurisdiction": "ALL",
+  "onlyOpen": true,
+  "sortBy": "deadline",
+  "registeredAfter": "",
+  "onlyNew": false,
+  "includeDetails": true,
+  "maxItems": 30
+}

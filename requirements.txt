@@ -1,0 +1,3 @@
+# GrantScout has ZERO required third-party runtime dependencies (Python 3.12 standard library only).
+# Optional: pytest gives a nicer test runner; the same tests run with `python -m unittest`.
+pytest>=8.0

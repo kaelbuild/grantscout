@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.venv/
+out/
+out_live/
+PREFLIGHT_BUILD_NOTE.md
+*.log
+.DS_Store

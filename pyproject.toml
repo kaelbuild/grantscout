@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grantscout"
+version = "0.1.0"
+description = "GrantScout — match Korean government startup support programs to a founder profile (Nebius Token Factory + Tavily)"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "kaelbuild" }]
+
+[project.scripts]
+grantscout = "grantscout.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["grantscout*"]
